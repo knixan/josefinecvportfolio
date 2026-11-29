@@ -17,8 +17,9 @@ const greatVibes = Great_Vibes({
 });
 
 export const metadata: Metadata = {
-  title: "Josefine Eriksson CV",
-  description: "CV for Josefine Eriksson",
+  title: "Josefine Eriksson – Fullstack Developer & Product Engineer",
+  description:
+    "Portfolio för Josefine Eriksson – fullstackutvecklare med bakgrund inom UX/UI, produktutveckling och design.",
 };
 
 export default function RootLayout({

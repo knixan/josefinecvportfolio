@@ -7,11 +7,10 @@ import { useTranslate } from "@/locales/use-locales";
 
 type Category = "featured" | "apps" | "websites" | "design";
 
-const FEATURED_KEYS: string[] = [
+export const FEATURED_KEYS: string[] = [
   "knegarloggen",
+  "kladerEfterVader",
   "workeatout",
-  "skeningeVvs",
-  "jonnyerikssonKonst",
 ];
 
 const PROJECT_KEYS: string[] = [
@@ -28,7 +27,7 @@ const PROJECT_KEYS: string[] = [
   "motionzone",
 ];
 
-const PROJECT_DATA: Record<
+export const PROJECT_DATA: Record<
   string,
   {
     image: string;

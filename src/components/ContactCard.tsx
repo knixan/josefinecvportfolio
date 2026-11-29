@@ -71,7 +71,7 @@ export default function ContactCard() {
         </li>
         <li className="flex items-center gap-3">
           <FaMapMarkerAlt className="text-xs text-pink-400" />
-          Norra Strandvägen 1, Mjölby
+          {t("aside.location")}
         </li>
       </ul>
 

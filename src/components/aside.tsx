@@ -3,7 +3,6 @@
 import { FaRegStar, FaGlobe, FaRegCommentDots } from "react-icons/fa";
 import { getTechIcons } from "@/data/techIcons";
 import { useTranslate } from "@/locales/use-locales";
-import ContactCard from "./ContactCard";
 import { SwedishFlag, BritishFlag } from "./Flags";
 
 const programs = getTechIcons(
@@ -101,7 +100,6 @@ export default function Aside() {
         </p>
       </div>
 
-      <ContactCard />
     </aside>
   );
 }

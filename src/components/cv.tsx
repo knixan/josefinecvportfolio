@@ -105,8 +105,9 @@ export default function CV() {
         <span className="mt-3 block h-0.5 w-14 rounded-full bg-gradient-to-r from-pink-500 to-fuchsia-500" />
         <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-300">
           <p className="text-white">{t("aside.jobTitle")}</p>
-          <p>{t("aside.bio1")}</p>
           <p>{t("aside.bio2")}</p>
+          <p>{t("aside.bio3")}</p>
+          <p>{t("aside.bio4")}</p>
         </div>
 
         {/* Primär stack */}

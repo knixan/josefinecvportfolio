@@ -1,17 +1,18 @@
 {
   "nav": {
     "cv": "CV",
-    "aboutMe": "Om mig",
     "portfolio": "Portfolio",
     "kodDesign": "Kod & Design",
     "openMenu": "Öppna huvudmeny"
   },
   "aside": {
     "greeting": "Hej hej!",
-    "jobTitle": "Josefine Eriksson, Fullstackutvecklare med fokus på frontend",
+    "jobTitle": "Josefine Eriksson, Fullstackutvecklare · UX/UI · Produktutveckling",
     "location": "Mjölby, Sverige",
-    "bio1": "Sedan 2007 har jag designat och kodat webb, från hundratals bloggar i HTML/CSS/JS till dagens fullstack-projekt i React, Next.js och Node.js. Jag planerar, utvecklar och deployar hela applikationer, med fokus på tillgängliga och genomtänkta gränssnitt.",
-    "bio2": "Nyfiken på mitt arbete? Min portfolio säger mer om mig som utvecklare än ett CV kan göra.",
+    "bio1": "Jag är fullstackutvecklare med rötter i frontend, UX/UI och grafisk design. Jag bygger digitala produkter från idé och arkitektur till färdig lösning i produktion.",
+    "bio2": "Jag arbetar främst med Next.js, TypeScript, React, Node.js, PostgreSQL och Prisma. Jag trivs särskilt i skärningspunkten mellan affärslogik och genomtänkt användargränssnitt.",
+    "bio3": "Mina projekt utgår ofta från verkliga problem. Exempel är Knegarloggen, en SaaS-plattform med tre branschanpassade produkter, samt Kläder efter väder, en PWA med fokus på tillgänglighet och självständighet.",
+    "bio4": "Det som driver mig är att identifiera verkliga problem, bygga genomtänkta lösningar och få ut dem i verkligheten.",
     "primaryStack": "Primär Stack",
     "stackDatabase": "Databas/ORM",
     "downloadCv": "Ladda ner CV",
@@ -23,7 +24,7 @@
     "english": "Engelska",
     "references": "Referenser",
     "referencesText": "Referenser lämnas vid förfrågan",
-    "role": "Fullstackutvecklare med fokus på frontend",
+    "role": "Fullstackutvecklare · UX/UI · Produktutveckling",
     "skills": "Kompetens"
   },
   "approach": {
@@ -53,7 +54,7 @@
       "Jag sätter upp arkitekturen och väljer de paket som passar projektet bäst.",
       "Jag sätter upp en kanban, agent.md och skills.md.",
       "Jag bygger med fokus på design, användarvänlighet och bra funktioner.",
-      "Jag jobbar AI-drivet i VS Code eller Orca, ibland i flera git worktrees samtidigt.",
+      "Jag arbetar AI-assisterat i VS Code eller Orca, ibland i flera Git worktrees samtidigt.",
       "Jag testar och granskar projektet: säkerhet, tillgänglighet, prestanda och SEO.",
       "Jag sätter projektet live."
     ]
@@ -142,14 +143,6 @@
       }
     }
   },
-  "aboutMe": {
-    "title": "Om mig",
-    "p1": "Jag är en fullstackutvecklare med rötterna i frontend och ett öga för design som funnits med sedan 2007. Det som började som nyfikenhet med att designa bloggar, bygga webbutiker och sälja egna produkter har vuxit till ett djupt och genuint intresse för att bygga moderna webbapplikationer från grunden.",
-    "p2": "Idag arbetar jag primärt i Next.js, TypeScript, React och Node.js med PostgreSQL och Prisma som databaslager. Jag rör mig bekvämt genom hela stacken, men det är i skärningspunkten mellan logik och gränssnitt jag trivs bäst, där affärslogiken möter ett genomtänkt UI. Mitt senaste egna projekt är Knegarloggen, en SaaS-applikation för fakturering och jobbloggning riktad mot svenska hantverkare, byggd med fullständig auth och relationsdatabas. Den kommer att publiceras som PWA samt som Android-app via Google Play.",
-    "p3": "Jag har också byggt Kläder efter väder, en PWA riktad mot barn med IF och autism, som hjälper dem att självständigt välja rätt kläder baserat på vädret.",
-    "p4": "Jag är driven, lär mig snabbt och motiveras av att ta ett projekt från idé till färdig produkt. Jag söker nu en fast tjänst där jag kan bidra med både teknisk bredd och designkänsla och fortsätta växa tillsammans med ett team.",
-    "videoLabel": "Piano trudelutt"
-  },
   "portfolio": {
     "title": "Min Portfolio",
     "tagline": [
@@ -178,8 +171,8 @@
         "alt": "Jonny Eriksson Konst"
       },
       "knegarloggen": {
-        "title": "Knegarloggen",
-        "description": "Fullstack SaaS i ett pnpm-monorepo med tre syskonappar: Knegarloggen för hantverkare, Giggerloggen för frilansare och konsulter samt Hemfixloggen för städ och trädgård. Planera jobb, material och kostnader och skicka fakturor direkt till kunderna, med ROT- och RUT-avdrag, delade paket för auth, Stripe och UI.",
+        "title": "Knegarloggen – tre SaaS-produkter i en plattform",
+        "description": "En modulär SaaS-plattform i ett pnpm-monorepo med tre branschanpassade produkter: Knegarloggen för hantverkare, Giggerloggen för frilansare och konsulter samt Hemfixloggen för städ- och trädgårdsföretag. Produkterna delar teknisk grund, affärslogik och paket för auth, Stripe och UI.",
         "alt": "Knegarloggen"
       },
       "tassaIn": {
@@ -217,7 +210,10 @@
         "description": "Webbshop med produktkatalog, varianthantering, checkout, orderhantering och adminpanel med statistik och PDF-fakturor. Sanity CMS med inbäddad Studio gör att kunden själv kan redigera sidornas innehåll.",
         "alt": "Sweettime-UF"
       }
-    }
+    },
+    "featuredTitle": "Utvalda projekt",
+    "seeAll": "Se alla projekt",
+    "scrollToProjects": "Se mina projekt"
   },
   "filter": {
     "featured": "Utvalda",

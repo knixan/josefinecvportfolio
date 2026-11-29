@@ -8,6 +8,7 @@ import {
   FaRegFileAlt,
 } from "react-icons/fa";
 import { useTranslate } from "@/locales/use-locales";
+import { SOCIALS } from "./ContactCard";
 
 export default function Hero() {
   const { t } = useTranslate();
@@ -33,6 +34,9 @@ export default function Hero() {
           </h1>
           <p className="mt-4 text-lg sm:text-xl text-slate-200">
             {t("aside.role")}
+          </p>
+          <p className="mt-5 max-w-lg text-base leading-relaxed text-slate-300">
+            {t("aside.bio1")}
           </p>
 
           <ul className="mt-8 space-y-3 text-sm sm:text-base text-slate-300">
@@ -60,7 +64,28 @@ export default function Hero() {
             </li>
           </ul>
 
+          <div className="mt-6 flex gap-5">
+            {SOCIALS.map((social) => (
+              <a
+                key={social.label}
+                href={social.href}
+                aria-label={social.label}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xl text-slate-300 hover:text-pink-400 transition-colors"
+              >
+                <social.icon />
+              </a>
+            ))}
+          </div>
+
           <div className="mt-10 flex flex-wrap gap-4">
+            <a
+              href="#projekt"
+              className="inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-pink-500 to-fuchsia-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-pink-500/30 hover:shadow-pink-500/50 hover:brightness-110 transition-all"
+            >
+              {t("portfolio.scrollToProjects")}
+            </a>
             <a
               href="/Pdf/CV-SE-JosefineEriksson.pdf"
               download="CV-SE-JosefineEriksson.pdf"

@@ -1,17 +1,18 @@
 {
   "nav": {
     "cv": "CV",
-    "aboutMe": "About me",
     "portfolio": "Portfolio",
     "kodDesign": "Code & Design",
     "openMenu": "Open main menu"
   },
   "aside": {
     "greeting": "Hello!",
-    "jobTitle": "Josefine Eriksson, Fullstack Developer with a focus on frontend",
+    "jobTitle": "Josefine Eriksson, Fullstack Developer · UX/UI · Product Development",
     "location": "Mjölby, Sweden",
-    "bio1": "Since 2007 I've designed and coded the web, from hundreds of blogs in HTML/CSS/JS to today's fullstack projects in React, Next.js and Node.js. I plan, develop and deploy complete applications, with a focus on accessible and thoughtful interfaces.",
-    "bio2": "Curious about my work? My portfolio says more about me as a developer than a CV can.",
+    "bio1": "I'm a fullstack developer with roots in frontend, UX/UI and graphic design. I build digital products from idea and architecture to a finished solution in production.",
+    "bio2": "I work primarily with Next.js, TypeScript, React, Node.js, PostgreSQL and Prisma. I thrive especially where business logic meets a thoughtful user interface.",
+    "bio3": "My projects often start with real problems. Examples include Knegarloggen, a SaaS platform with three industry-specific products, and Clothes by Weather, a PWA focused on accessibility and independence.",
+    "bio4": "What drives me is identifying real problems, building thoughtful solutions and getting them into the real world.",
     "primaryStack": "Primary Stack",
     "stackDatabase": "Database/ORM",
     "downloadCv": "Download CV",
@@ -23,7 +24,7 @@
     "english": "English",
     "references": "References",
     "referencesText": "References are provided upon request.",
-    "role": "Fullstack Developer with a focus on frontend",
+    "role": "Fullstack Developer · UX/UI · Product Development",
     "skills": "Skills"
   },
   "approach": {
@@ -53,7 +54,7 @@
       "I set up the architecture and choose the packages that best fit the project.",
       "I set up a kanban board, agent.md and skills.md.",
       "I build with a focus on design, usability and solid features.",
-      "I work AI-driven in VS Code or Orca, sometimes in several git worktrees at once.",
+      "I work with AI-assisted development in VS Code or Orca, sometimes across several Git worktrees.",
       "I test and review the project: security, accessibility, performance and SEO.",
       "I take the project live."
     ]
@@ -142,14 +143,6 @@
       }
     }
   },
-  "aboutMe": {
-    "title": "About me",
-    "p1": "I'm a fullstack developer with a frontend focus and a design background that goes back to 2007. What started as curiosity about designing blogs, building online stores and selling my own products has grown into a genuine passion for building modern web applications end to end.",
-    "p2": "My primary stack is Next.js, TypeScript, React, and Node.js with PostgreSQL and Prisma. I'm comfortable across the full stack, but I'm at my best where business logic meets thoughtful UI. My most recent personal project is Knegarloggen, a SaaS application for invoicing and job logging aimed at Swedish tradespeople, built with full authentication and a relational database. It is set to launch as a PWA and as an Android app on Google Play.",
-    "p3": "I also built Kläder efter väder, a PWA designed for children with intellectual disabilities and autism, helping them independently choose appropriate clothing based on the weather.",
-    "p4": "I learn fast, take ownership of what I build, and care about delivering things that actually work well, not just look good. I'm currently looking for a permanent position where I can contribute with both technical depth and design sensibility, and keep growing as part of a team.",
-    "videoLabel": "Piano tune"
-  },
   "portfolio": {
     "title": "My Portfolio",
     "tagline": [
@@ -178,8 +171,8 @@
         "alt": "Jonny Eriksson Konst"
       },
       "knegarloggen": {
-        "title": "Knegarloggen",
-        "description": "Fullstack SaaS in a pnpm monorepo with three sibling apps: Knegarloggen for tradespeople, Giggerloggen for freelancers and consultants, and Hemfixloggen for cleaning and gardening. Plan jobs, materials and costs and send invoices straight to customers, with ROT and RUT tax deductions and shared packages for auth, Stripe and UI.",
+        "title": "Knegarloggen – three SaaS products in one platform",
+        "description": "A modular SaaS platform in a pnpm monorepo with three industry-specific products: Knegarloggen for tradespeople, Giggerloggen for freelancers and consultants, and Hemfixloggen for cleaning and gardening businesses. The products share technical foundations, business logic and packages for auth, Stripe and UI.",
         "alt": "Knegarloggen"
       },
       "tassaIn": {
@@ -217,7 +210,10 @@
         "description": "Web store with product catalog, variant handling, checkout, order management and an admin panel with statistics and PDF invoices. Sanity CMS with an embedded Studio lets the client edit page content themselves.",
         "alt": "Sweettime-UF"
       }
-    }
+    },
+    "featuredTitle": "Featured projects",
+    "seeAll": "See all projects",
+    "scrollToProjects": "See my projects"
   },
   "filter": {
     "featured": "Featured",

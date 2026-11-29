@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import Aside from "@/components/aside";
 import CV from "@/components/cv";
+import FeaturedProjects from "@/components/FeaturedProjects";
 
 export default function HomePage() {
   return (
@@ -13,6 +14,7 @@ export default function HomePage() {
 
       <div className="relative">
         <Hero />
+        <FeaturedProjects />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-8 pt-12 lg:pt-20 pb-20 flex flex-col lg:flex-row gap-10 lg:gap-12">
           <CV />
