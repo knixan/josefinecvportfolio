@@ -8,12 +8,14 @@ import { useTranslate } from "@/locales/use-locales";
 type Category = "featured" | "apps" | "websites" | "design";
 
 export const FEATURED_KEYS: string[] = [
+  "jobbsamlaren",
   "knegarloggen",
   "kladerEfterVader",
   "workeatout",
 ];
 
 const PROJECT_KEYS: string[] = [
+  "jobbsamlaren",
   "workeatout",
   "nathanget",
   "jonnyerikssonKonst",
@@ -37,6 +39,13 @@ export const PROJECT_DATA: Record<
     codeLink?: string;
   }
 > = {
+  jobbsamlaren: {
+    image: "/image/mockupbilder/jobbsamlaren.png",
+    tech: "React, Next.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, Zod, BetterAuth, Gemini AI, Vitest",
+    category: "apps",
+    projectLink: "https://jobbsamlaren.vercel.app/",
+    codeLink: "https://github.com/knixan/jobbsamlaren",
+  },
   workeatout: {
     image: "/image/mockupbilder/workeatout.png",
     tech: "React, Next.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, pnpm, Zod, BetterAuth, Resend, UploadThing, Vitest, PWA",

@@ -201,6 +201,11 @@
         "description": "Web shop for posters and prints with a product catalog, categories, cart, checkout and order management, plus an admin panel. Sanity CMS lets the client edit text and change images themselves.",
         "alt": "Jonny Eriksson Konst"
       },
+      "jobbsamlaren": {
+        "title": "Jobbsamlaren – AI-powered job search",
+        "description": "A web app that gathers job listings from multiple sources and uses AI to match and rank them against the user's search profiles. The AI reviews the CV, suggests search profiles and writes cover letters tailored to each listing. Users connect their own Gemini API key, which is stored encrypted with AES-256-GCM.",
+        "alt": "Jobbsamlaren"
+      },
       "knegarloggen": {
         "title": "Knegarloggen – three SaaS products in one platform",
         "description": "A modular SaaS platform in a pnpm monorepo with three industry-specific products: Knegarloggen for tradespeople, Giggerloggen for freelancers and consultants, and Hemfixloggen for cleaning and gardening businesses. The products share technical foundations, business logic and packages for auth, Stripe and UI.",
