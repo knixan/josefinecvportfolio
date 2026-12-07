@@ -70,7 +70,10 @@ export default function CV() {
   const approachProjects = t("approach.projects", {
     returnObjects: true,
   }) as { title: string; text: string }[];
-  const workflow = t("approach.workflow", { returnObjects: true }) as string[];
+  const workflow = t("approach.workflow", { returnObjects: true }) as {
+    title: string;
+    description: string;
+  }[];
 
   const jobs = [
     "erakcins",
@@ -164,19 +167,19 @@ export default function CV() {
             open={openApproach === "workflow"}
             onToggle={toggleApproach}
           >
-            <ol className="space-y-3">
-              {workflow.map((step, i) => (
+            <ul className="space-y-4">
+              {workflow.map((step) => (
                 <li
-                  key={i}
-                  className="flex items-start gap-3 text-sm leading-relaxed text-slate-300"
+                  key={step.title}
+                  className="border-l-2 border-pink-500/60 pl-4 text-sm leading-relaxed text-slate-300"
                 >
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-pink-500/15 text-xs font-medium text-pink-400">
-                    {i + 1}
+                  <span>
+                    <strong className="block font-medium text-white">{step.title}</strong>
+                    <span className="mt-1 block">{step.description}</span>
                   </span>
-                  <span className="pt-0.5">{step}</span>
                 </li>
               ))}
-            </ol>
+            </ul>
           </Collapsible>
         </div>
       </section>

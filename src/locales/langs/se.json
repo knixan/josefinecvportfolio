@@ -25,7 +25,9 @@
     "references": "Referenser",
     "referencesText": "Referenser lämnas vid förfrågan",
     "role": "Fullstackutvecklare · UX/UI · Produktutveckling",
-    "skills": "Kompetens"
+    "skills": "Kompetens",
+    "productionTitle": "Produktion & integrationer",
+    "productionText": "Jag arbetar även med hosting, domäner och DNS, miljövariabler, produktionsdatabaser, autentisering, betalningar och transaktionell e-post – utifrån projektets behov."
   },
   "approach": {
     "mindsetTitle": "Så tänker jag när jag jobbar",
@@ -50,13 +52,42 @@
     ],
     "workflowTitle": "Mitt arbetsflöde",
     "workflow": [
-      "Jag funderar på problemet och lösningen.",
-      "Jag sätter upp arkitekturen och väljer de paket som passar projektet bäst.",
-      "Jag sätter upp en kanban, agent.md och skills.md.",
-      "Jag bygger med fokus på design, användarvänlighet och bra funktioner.",
-      "Jag arbetar AI-assisterat i VS Code eller Orca, ibland i flera Git worktrees samtidigt.",
-      "Jag testar och granskar projektet: säkerhet, tillgänglighet, prestanda och SEO.",
-      "Jag sätter projektet live."
+      {
+        "title": "Problemanalys",
+        "description": "Jag identifierar problem, användarbehov, verksamhetskrav och möjliga lösningar."
+      },
+      {
+        "title": "Systemarkitektur",
+        "description": "Jag väljer teknikstack, paket, datamodeller, integrationer och projektstruktur."
+      },
+      {
+        "title": "Projektplanering",
+        "description": "Jag sätter upp Kanban, projektinstruktioner för kodagenter, utvecklingsmiljö och versionshantering."
+      },
+      {
+        "title": "UX/UI och design",
+        "description": "Jag utformar visuell identitet, användarflöden, komponenter och responsiva gränssnitt."
+      },
+      {
+        "title": "Fullstackutveckling",
+        "description": "Jag utvecklar frontend, backend, databaser, autentisering, affärslogik och integrationer."
+      },
+      {
+        "title": "AI-assisterad utveckling",
+        "description": "Jag arbetar med kodagenter i VS Code och Orca, kontextstyrning och ibland parallella Git worktrees."
+      },
+      {
+        "title": "Kvalitetssäkring",
+        "description": "Jag testar och granskar funktionalitet, säkerhet, tillgänglighet, prestanda och SEO."
+      },
+      {
+        "title": "Produktionsmiljö",
+        "description": "Jag konfigurerar hosting, miljövariabler, domäner, DNS, databaser och e-posttjänster efter projektets behov."
+      },
+      {
+        "title": "Driftsättning och vidareutveckling",
+        "description": "Jag publicerar applikationen, verifierar funktionaliteten i produktion och fortsätter förbättra den."
+      }
     ]
   },
   "cv": {
@@ -246,5 +277,24 @@
     "fullstackDesigner": "Fullstack Developer & Designer",
     "allRightsReserved": "Alla rättigheter förbehållna",
     "backToTop": "Till toppen"
+  },
+  "journey": {
+    "eyebrow": "Hela utvecklingskedjan",
+    "title": "Från problem till produkt i produktion",
+    "intro": "Jag tar ansvar för hela resan: förstår behovet, formger lösningen, bygger den och ser till att den fungerar efter lansering.",
+    "phases": [
+      {
+        "title": "Förstå & planera",
+        "description": "Jag analyserar användarbehov och verksamhetskrav, väljer arkitektur och planerar arbetet."
+      },
+      {
+        "title": "Designa & bygga",
+        "description": "Jag skapar användarvänliga gränssnitt och utvecklar frontend, backend och integrationer med AI som stöd i arbetsflödet."
+      },
+      {
+        "title": "Testa & driftsätta",
+        "description": "Jag kvalitetssäkrar lösningen, konfigurerar produktionsmiljön och fortsätter förbättra efter publicering."
+      }
+    ]
   }
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { FaRegStar, FaGlobe, FaRegCommentDots } from "react-icons/fa";
+import { FaRegStar, FaGlobe, FaRegCommentDots, FaServer } from "react-icons/fa";
 import { getTechIcons } from "@/data/techIcons";
 import { useTranslate } from "@/locales/use-locales";
 import { SwedishFlag, BritishFlag } from "./Flags";
@@ -46,6 +46,16 @@ export default function Aside() {
 
   return (
     <aside className="w-full lg:w-[38%] flex-none space-y-6">
+      <div className="card p-6">
+        <h3 className="flex items-center gap-3 text-lg font-medium text-white">
+          <FaServer className="text-pink-400" />
+          {t("aside.productionTitle")}
+        </h3>
+        <p className="mt-3 text-sm leading-relaxed text-slate-300">
+          {t("aside.productionText")}
+        </p>
+      </div>
+
       {/* Kompetens */}
       <div className="card p-6">
         <h3 className="flex items-center gap-3 text-lg font-medium text-white">

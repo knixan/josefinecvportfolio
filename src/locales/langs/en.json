@@ -25,7 +25,9 @@
     "references": "References",
     "referencesText": "References are provided upon request.",
     "role": "Fullstack Developer · UX/UI · Product Development",
-    "skills": "Skills"
+    "skills": "Skills",
+    "productionTitle": "Production & integrations",
+    "productionText": "I also work with hosting, domains and DNS, environment variables, production databases, authentication, payments and transactional email, depending on the project."
   },
   "approach": {
     "mindsetTitle": "How I think when I work",
@@ -50,13 +52,42 @@
     ],
     "workflowTitle": "My workflow",
     "workflow": [
-      "I think through the problem and the solution.",
-      "I set up the architecture and choose the packages that best fit the project.",
-      "I set up a kanban board, agent.md and skills.md.",
-      "I build with a focus on design, usability and solid features.",
-      "I work with AI-assisted development in VS Code or Orca, sometimes across several Git worktrees.",
-      "I test and review the project: security, accessibility, performance and SEO.",
-      "I take the project live."
+      {
+        "title": "Problem analysis",
+        "description": "I identify problems, user needs, business requirements and possible solutions."
+      },
+      {
+        "title": "System architecture",
+        "description": "I choose the tech stack, packages, data models, integrations and project structure."
+      },
+      {
+        "title": "Project planning",
+        "description": "I set up Kanban, coding-agent instructions, the development environment and version control."
+      },
+      {
+        "title": "UX/UI and design",
+        "description": "I design the visual identity, user flows, components and responsive interfaces."
+      },
+      {
+        "title": "Fullstack development",
+        "description": "I build frontend, backend, databases, authentication, business logic and integrations."
+      },
+      {
+        "title": "AI-assisted development",
+        "description": "I work with coding agents in VS Code and Orca, context management and sometimes parallel Git worktrees."
+      },
+      {
+        "title": "Quality assurance",
+        "description": "I test and review functionality, security, accessibility, performance and SEO."
+      },
+      {
+        "title": "Production environment",
+        "description": "I configure hosting, environment variables, domains, DNS, databases and email services as needed."
+      },
+      {
+        "title": "Deployment and iteration",
+        "description": "I publish the application, verify it in production and keep improving it."
+      }
     ]
   },
   "cv": {
@@ -246,5 +277,24 @@
     "fullstackDesigner": "Fullstack Developer & Designer",
     "allRightsReserved": "All rights reserved",
     "backToTop": "Back to top"
+  },
+  "journey": {
+    "eyebrow": "The full development journey",
+    "title": "From problem to product in production",
+    "intro": "I take responsibility for the whole journey: understanding the need, designing and building the solution, and making sure it works after launch.",
+    "phases": [
+      {
+        "title": "Understand & plan",
+        "description": "I analyse user needs and business requirements, choose the architecture and plan the work."
+      },
+      {
+        "title": "Design & build",
+        "description": "I create usable interfaces and develop frontend, backend and integrations, with AI supporting the workflow."
+      },
+      {
+        "title": "Test & launch",
+        "description": "I assure quality, configure the production environment and keep improving after release."
+      }
+    ]
   }
 }
