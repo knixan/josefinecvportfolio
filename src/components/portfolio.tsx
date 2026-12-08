@@ -55,7 +55,7 @@ export const PROJECT_DATA: Record<
   },
   nathanget: {
     image: "/image/mockupbilder/näthänget.png",
-    tech: "React Vite, React Native, Expo, Hono, TypeScript, PostgreSQL, Prisma, pnpm, Turborepo",
+    tech: "React Vite, React Native, Expo, ASP.NET Core, C#, TypeScript, PostgreSQL, Entity Framework Core, pnpm, Turborepo",
     category: "apps",
     codeLink: "https://github.com/knixan/nathanget-monorepo",
   },
@@ -86,7 +86,7 @@ export const PROJECT_DATA: Record<
     image: "/image/mockupbilder/kladereftervader.png",
     tech: "React, Next.js, Node.js, TypeScript, Tailwind CSS, OpenWeatherMap API",
     category: "websites",
-    projectLink: "https://kladereftervader.se",
+    projectLink: "https://kladereftervader.vercel.app/",
     codeLink: "https://github.com/knixan/kladereftervader",
   },
   bMovies: {

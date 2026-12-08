@@ -56,7 +56,8 @@ export default function ProjectCard({
             src={image}
             alt={alt}
             fill
-            sizes="(max-width: 768px) 100vw, 60vw"
+            loading={index < 4 ? "eager" : "lazy"}
+            sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 680px"
             style={{ objectFit: "contain" }} // Garanterar att HELA bilden alltid syns
             className="transition-transform duration-700 group-hover/image:scale-[1.03]"
           />
@@ -154,7 +155,6 @@ export default function ProjectCard({
                 width={1600}
                 height={900}
                 className="rounded-lg max-w-full max-h-[75vh] w-auto h-auto object-contain"
-                quality={95}
               />
             </div>
           </div>

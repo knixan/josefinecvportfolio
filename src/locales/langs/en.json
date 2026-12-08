@@ -34,7 +34,7 @@
     "mindsetIntro": "My own projects almost always start with a problem I've run into myself. I start from the design and look for solutions that make everyday life easier for someone. Then I want to get them live.",
     "projects": [
       {
-        "title": "kladereftervader.se",
+        "title": "Kläder efter väder",
         "text": "I had this idea for several years before I was able to build it. Young children and people with, for example, intellectual disabilities or autism can find it hard to dress for the weather. The app helps them and their parents choose the right clothes, so nobody heads out in a thin jacket when it's −5 °C."
       },
       {
@@ -193,7 +193,7 @@
       },
       "nathanget": {
         "title": "Näthänget (Work in progress)",
-        "description": "Monorepo with pnpm and Turborepo, featuring a web app in React Vite, a mobile app in React Native/Expo, a Hono backend, plus Prisma and PostgreSQL.",
+        "description": "Monorepo with pnpm and Turborepo, featuring a React and Vite web app, a React Native/Expo mobile app, and an ASP.NET Core backend in C# with Entity Framework Core and PostgreSQL.",
         "alt": "Näthänget"
       },
       "jonnyerikssonKonst": {

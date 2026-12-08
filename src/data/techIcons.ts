@@ -72,6 +72,7 @@ const techIconMap: Record<string, TechIcon> = {
   bootstrap: { icon: SiBootstrap, name: "Bootstrap", color: "#f472b6" },
   sql: { icon: SiPostgresql, name: "SQL", color: "#f472b6" },
   "asp.net core": { icon: SiDotnet, name: "ASP.NET Core", color: "#f472b6" },
+  "entity framework core": { icon: SiDotnet, name: "Entity Framework Core", color: "#f472b6" },
   "c#": { icon: FaCode, name: "C#", color: "#f472b6" },
   csharp: { icon: FaCode, name: "C#", color: "#f472b6" },
   angular: { icon: SiAngular, name: "Angular", color: "#f472b6" },
