@@ -23,7 +23,6 @@ const PROJECT_KEYS: string[] = [
   "sweettimeUf",
   "kodochdesign",
   "skeningeVvs",
-  "tassaIn",
   "kladerEfterVader",
   "bMovies",
   "motionzone",
@@ -102,14 +101,6 @@ export const PROJECT_DATA: Record<
     category: "apps",
     projectLink: "https://motionzoneworld.com/",
     codeLink: "https://github.com/motionzoneproject/motionzoneproject",
-  },
-
-  tassaIn: {
-    image: "/image/mockupbilder/tassain.png",
-    tech: "React Vite, ASP.NET Core, C#, TypeScript, Tailwind CSS, Shadcn",
-    category: "apps",
-    codeLink: "https://github.com/knixan/tassa-in",
-    projectLink: "https://tassa-in.vercel.app/",
   },
 
   sweettimeUf: {
@@ -206,6 +197,7 @@ export default function Portfolio() {
                   title={t(`portfolio.projects.${key}.title`)}
                   description={t(`portfolio.projects.${key}.description`)}
                   image={data.image}
+                  eager={index === 0}
                   alt={t(`portfolio.projects.${key}.alt`)}
                   tech={data.tech}
                   projectLink={data.projectLink}

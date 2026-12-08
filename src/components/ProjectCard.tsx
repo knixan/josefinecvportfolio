@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { FaTimes, FaExpandAlt, FaGlobe, FaGithub } from "react-icons/fa";
@@ -11,6 +11,7 @@ interface ProjectCardProps {
   title: string;
   description: string;
   image: string;
+  eager?: boolean;
   alt: string;
   tech: string;
   projectLink?: string;
@@ -22,6 +23,7 @@ export default function ProjectCard({
   title,
   description,
   image,
+  eager = false,
   alt,
   tech,
   projectLink,
@@ -29,12 +31,33 @@ export default function ProjectCard({
   index,
 }: ProjectCardProps) {
   const [isImageModalOpen, setIsImageModalOpen] = useState(false);
+  const imageButtonRef = useRef<HTMLButtonElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
   const { t } = useTranslate();
 
-  const toggleModal = () => {
-    setIsImageModalOpen(!isImageModalOpen);
-    document.body.style.overflow = isImageModalOpen ? "unset" : "hidden";
-  };
+  useEffect(() => {
+    if (!isImageModalOpen) return;
+
+    const previousOverflow = document.body.style.overflow;
+    const trigger = imageButtonRef.current;
+    document.body.style.overflow = "hidden";
+    closeButtonRef.current?.focus();
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsImageModalOpen(false);
+      if (event.key === "Tab") {
+        event.preventDefault();
+        closeButtonRef.current?.focus();
+      }
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = previousOverflow;
+      trigger?.focus();
+    };
+  }, [isImageModalOpen]);
 
   const isReversed = index % 2 === 1;
 
@@ -47,16 +70,17 @@ export default function ProjectCard({
       >
         {/* Bildbehållare - Optimerad för breda panoramabilder */}
         <button
+          ref={imageButtonRef}
           type="button"
           className="w-full md:w-[60%] aspect-[16/9] relative rounded-xl overflow-hidden group/image cursor-pointer flex-none bg-white"
-          onClick={toggleModal}
+          onClick={() => setIsImageModalOpen(true)}
           aria-label={alt}
         >
           <Image
             src={image}
             alt={alt}
             fill
-            loading={index < 4 ? "eager" : "lazy"}
+            loading={eager ? "eager" : "lazy"}
             sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 680px"
             style={{ objectFit: "contain" }} // Garanterar att HELA bilden alltid syns
             className="transition-transform duration-700 group-hover/image:scale-[1.03]"
@@ -135,16 +159,23 @@ export default function ProjectCard({
 
       {/* Bild-modal (Fullskärm) */}
       {isImageModalOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={alt}
+          className="fixed inset-0 z-50 flex items-center justify-center p-4"
+        >
           <div
             className="absolute inset-0 bg-[#140a22]/90 backdrop-blur-md"
-            onClick={toggleModal}
+            onClick={() => setIsImageModalOpen(false)}
           ></div>
           <div className="relative max-w-6xl max-h-[85vh] w-full h-full flex flex-col items-center justify-center z-10">
             <button
-              onClick={toggleModal}
+              ref={closeButtonRef}
+              type="button"
+              onClick={() => setIsImageModalOpen(false)}
               className="absolute -top-12 right-0 text-slate-300 hover:text-pink-400 transition-colors p-2"
-              aria-label="Stäng"
+              aria-label={t("portfolio.closeImage")}
             >
               <FaTimes className="text-xl" />
             </button>

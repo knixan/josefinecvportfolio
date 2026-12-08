@@ -3,7 +3,8 @@
     "cv": "CV",
     "portfolio": "Portfolio",
     "kodDesign": "Code & Design",
-    "openMenu": "Open main menu"
+    "openMenu": "Open main menu",
+    "closeMenu": "Close main menu"
   },
   "aside": {
     "greeting": "Hello!",
@@ -211,11 +212,6 @@
         "description": "A modular SaaS platform in a pnpm monorepo with three industry-specific products: Knegarloggen for tradespeople, Giggerloggen for freelancers and consultants, and Hemfixloggen for cleaning and gardening businesses. The products share technical foundations, business logic and packages for auth, Stripe and UI.",
         "alt": "Knegarloggen"
       },
-      "tassaIn": {
-        "title": "Tassa In",
-        "description": "Booking system for animal care with its own API, time management, capacity control and admin panel.",
-        "alt": "Tassa In"
-      },
       "bMovies": {
         "title": "B-Movies",
         "description": "Web store for B-movies using the TMDb API to import movies to the database, with cart, checkout and admin panel.",
@@ -249,7 +245,8 @@
     },
     "featuredTitle": "Featured projects",
     "seeAll": "See all projects",
-    "scrollToProjects": "See my projects"
+    "scrollToProjects": "See my projects",
+    "closeImage": "Close image"
   },
   "filter": {
     "featured": "Featured",
@@ -265,9 +262,6 @@
     },
     "design2": {
       "title": "Skeninge VVS: UI Design in Figma"
-    },
-    "design3": {
-      "title": "Tassa In: UI Design in Figma"
     },
     "design4": {
       "title": "Folk House in Tranås: UI Design in Figma (In progress)"

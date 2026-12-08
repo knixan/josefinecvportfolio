@@ -59,7 +59,11 @@ export default function Navbar() {
 
         {/* Mobil-meny knapp */}
         <button
+          type="button"
           onClick={() => setIsOpen(!isOpen)}
+          aria-label={t(isOpen ? "nav.closeMenu" : "nav.openMenu")}
+          aria-expanded={isOpen}
+          aria-controls="main-navigation"
           className="md:hidden text-white text-xl p-2"
         >
           {isOpen ? <FaTimes /> : <FaBars />}
@@ -67,6 +71,7 @@ export default function Navbar() {
 
         {/* Navigationslänkar */}
         <div
+          id="main-navigation"
           className={`absolute md:relative top-full left-0 w-full md:w-auto bg-[#140a22]/95 backdrop-blur-xl md:bg-transparent md:backdrop-blur-none border-b border-white/5 md:border-none p-6 md:p-0 flex-col md:flex-row md:flex items-center gap-2 md:gap-1 ${
             isOpen ? "flex" : "hidden"
           }`}
