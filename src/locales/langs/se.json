@@ -40,7 +40,7 @@
       },
       {
         "title": "workeatout.se",
-        "text": "Jag vet hur, hur mycket och när jag ska äta, men att skriva inköpslistan var tråkigt. Nu får jag en färdig lista med rätt mängder att handla hem."
+        "text": "Jag vet hur, hur mycket och när jag ska äta, men att skriva inköpslistan var tråkigt. Nu får jag en färdig lista med rätt mängder att handla hem och kan analysera maten med AI."
       },
       {
         "title": "skeningevvs.se",
@@ -189,7 +189,7 @@
     "projects": {
       "workeatout": {
         "title": "Workeatout",
-        "description": "SaaS-app för kost och träning, byggd som PWA. Medlemmar väljer recept till sin meny för 1–7 dagar och får en sammanräknad inköpslista och kcal per dag. Admin hanterar recept, ingredienser och medlemmar, med inloggning, e-postverifiering och bilduppladdning.",
+        "description": "SaaS-app för kost och träning, byggd som PWA. Medlemmar väljer recept till sin meny för 1–7 dagar och får en sammanräknad inköpslista och kcal per dag. Med AI kan maten analyseras för att ge bättre koll på innehållet. Admin hanterar recept, ingredienser och medlemmar, med inloggning, e-postverifiering och bilduppladdning.",
         "alt": "Workeatout"
       },
       "nathanget": {

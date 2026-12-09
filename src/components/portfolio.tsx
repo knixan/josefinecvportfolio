@@ -47,7 +47,7 @@ export const PROJECT_DATA: Record<
   },
   workeatout: {
     image: "/image/mockupbilder/workeatout.png",
-    tech: "React, Next.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, pnpm, Zod, BetterAuth, Resend, UploadThing, Vitest, PWA",
+    tech: "React, Next.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, pnpm, Zod, BetterAuth, Resend, UploadThing, Gemini AI, Vitest, PWA",
     category: "apps",
     projectLink: "https://workeatout-two.vercel.app",
     codeLink: "https://github.com/knixan/workeatout",

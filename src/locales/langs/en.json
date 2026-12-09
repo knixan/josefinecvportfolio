@@ -40,7 +40,7 @@
       },
       {
         "title": "workeatout.se",
-        "text": "I know how, how much and when to eat, but writing the shopping list was tedious. Now I get a ready-made list with the right amounts to buy."
+        "text": "I know how, how much and when to eat, but writing the shopping list was tedious. Now I get a ready-made list with the right amounts to buy and can analyse food with AI."
       },
       {
         "title": "skeningevvs.se",
@@ -189,7 +189,7 @@
     "projects": {
       "workeatout": {
         "title": "Workeatout",
-        "description": "Diet and training SaaS app built as a PWA. Members pick recipes for a 1–7 day menu and get a combined shopping list and daily calorie summary. Admins manage recipes, ingredients and members, with authentication, email verification and image uploads.",
+        "description": "Diet and training SaaS app built as a PWA. Members pick recipes for a 1–7 day menu and get a combined shopping list and daily calorie summary. AI food analysis helps users better understand what they eat. Admins manage recipes, ingredients and members, with authentication, email verification and image uploads.",
         "alt": "Workeatout"
       },
       "nathanget": {
