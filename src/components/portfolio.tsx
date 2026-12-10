@@ -36,21 +36,26 @@ export const PROJECT_DATA: Record<
     category: "apps" | "websites";
     projectLink?: string;
     codeLink?: string;
+    figmaLink?: string;
   }
 > = {
   jobbsamlaren: {
     image: "/image/mockupbilder/jobbsamlaren.png",
     tech: "React, Next.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, Zod, BetterAuth, Gemini AI, Vitest",
     category: "apps",
-    projectLink: "https://jobbsamlaren.vercel.app/",
+    projectLink: "https://jobbsamlaren.se/",
     codeLink: "https://github.com/knixan/jobbsamlaren",
+    figmaLink:
+      "https://www.figma.com/design/0PYh08ny8G7AgHuqeA41jV/Jobbsamlaren?node-id=0-1",
   },
   workeatout: {
     image: "/image/mockupbilder/workeatout.png",
     tech: "React, Next.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, pnpm, Zod, BetterAuth, Resend, UploadThing, Gemini AI, Vitest, PWA",
     category: "apps",
-    projectLink: "https://workeatout-two.vercel.app",
+    projectLink: "https://workeatout.se/",
     codeLink: "https://github.com/knixan/workeatout",
+    figmaLink:
+      "https://www.figma.com/design/LvCzsWhQHvI5p4MbcXCSa8/workeatout?node-id=0-1",
   },
   nathanget: {
     image: "/image/mockupbilder/näthänget.png",
@@ -202,6 +207,7 @@ export default function Portfolio() {
                   tech={data.tech}
                   projectLink={data.projectLink}
                   codeLink={data.codeLink}
+                  figmaLink={data.figmaLink}
                 />
               );
             })}

@@ -183,8 +183,9 @@
       "UX/UI design"
     ],
     "subtitle": "A selection of projects I have designed and built, from fullstack applications with databases and payments to websites and UI design in Figma.",
-    "viewProject": "View project",
-    "viewCode": "View code",
+    "linkWebsite": "Website",
+    "linkGithub": "GitHub",
+    "linkFigma": "Figma",
     "tech": "Tech:",
     "projects": {
       "workeatout": {
@@ -256,6 +257,12 @@
     "design": "Design"
   },
   "figma": {
+    "design7": {
+      "title": "Workeatout: UI design in Figma"
+    },
+    "design6": {
+      "title": "Jobbsamlaren: UI design in Figma"
+    },
     "title": "Design & Prototypes",
     "design1": {
       "title": "UI Design in Figma"

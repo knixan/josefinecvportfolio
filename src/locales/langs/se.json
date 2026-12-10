@@ -183,8 +183,9 @@
       "UX/UI design"
     ],
     "subtitle": "Ett urval av projekt jag har designat och byggt, från fullstack-applikationer med databas och betalning till hemsidor och UI-design i Figma.",
-    "viewProject": "Visa projekt",
-    "viewCode": "Visa kod",
+    "linkWebsite": "Webbsida",
+    "linkGithub": "GitHub",
+    "linkFigma": "Figma",
     "tech": "Teknik:",
     "projects": {
       "workeatout": {
@@ -256,6 +257,12 @@
     "design": "Design"
   },
   "figma": {
+    "design7": {
+      "title": "Workeatout: UI-design i Figma"
+    },
+    "design6": {
+      "title": "Jobbsamlaren: UI-design i Figma"
+    },
     "title": "Design & Prototyper",
     "design1": {
       "title": "UI-design i Figma"

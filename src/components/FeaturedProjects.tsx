@@ -44,6 +44,7 @@ export default function FeaturedProjects() {
               tech={data.tech}
               projectLink={data.projectLink}
               codeLink={data.codeLink}
+              figmaLink={data.figmaLink}
             />
           );
         })}

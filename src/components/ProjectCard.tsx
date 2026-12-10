@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FaTimes, FaExpandAlt, FaGlobe, FaGithub } from "react-icons/fa";
+import { FaTimes, FaExpandAlt, FaGlobe, FaGithub, FaFigma } from "react-icons/fa";
 import { getTechIcons } from "@/data/techIcons";
 import { useTranslate } from "@/locales/use-locales";
 
@@ -16,6 +16,7 @@ interface ProjectCardProps {
   tech: string;
   projectLink?: string;
   codeLink?: string;
+  figmaLink?: string;
   index: number;
 }
 
@@ -28,6 +29,7 @@ export default function ProjectCard({
   tech,
   projectLink,
   codeLink,
+  figmaLink,
   index,
 }: ProjectCardProps) {
   const [isImageModalOpen, setIsImageModalOpen] = useState(false);
@@ -119,7 +121,7 @@ export default function ProjectCard({
                   className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-pink-500 to-fuchsia-500 px-5 py-2.5 text-xs font-semibold text-white shadow-lg shadow-pink-500/30 hover:brightness-110 transition-all"
                 >
                   <FaGlobe className="text-sm" />
-                  {t("portfolio.viewProject")}
+                  {t("portfolio.linkWebsite")}
                 </Link>
               )}
               {codeLink && (
@@ -130,7 +132,18 @@ export default function ProjectCard({
                   className="inline-flex items-center gap-2 rounded-full border border-pink-400/70 px-5 py-2.5 text-xs font-semibold text-white hover:bg-pink-500/10 transition-colors"
                 >
                   <FaGithub className="text-sm text-pink-300" />
-                  {t("portfolio.viewCode")}
+                  {t("portfolio.linkGithub")}
+                </Link>
+              )}
+              {figmaLink && (
+                <Link
+                  href={figmaLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-pink-400/70 px-5 py-2.5 text-xs font-semibold text-white hover:bg-pink-500/10 transition-colors"
+                >
+                  <FaFigma className="text-sm text-pink-300" />
+                  {t("portfolio.linkFigma")}
                 </Link>
               )}
             </div>

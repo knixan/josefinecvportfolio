@@ -5,6 +5,16 @@ import { useTranslate } from "@/locales/use-locales";
 
 const FIGMA_EMBEDS = [
   {
+    src: "https://embed.figma.com/design/0PYh08ny8G7AgHuqeA41jV/Jobbsamlaren?node-id=0-1&embed-host=share",
+    titleKey: "figma.design6.title",
+  },
+
+  {
+    src: "https://embed.figma.com/design/LvCzsWhQHvI5p4MbcXCSa8/workeatout?node-id=0-1&embed-host=share",
+    titleKey: "figma.design7.title",
+  },
+
+  {
     src: "https://embed.figma.com/design/L7Vwr7ypRMxuGrZfo3o5bC/Skeninge-VVS?node-id=0-1&embed-host=share",
     titleKey: "figma.design2.title",
   },
