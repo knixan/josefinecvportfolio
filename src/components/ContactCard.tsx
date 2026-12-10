@@ -1,8 +1,6 @@
 "use client";
 
 import {
-  FaFacebook,
-  FaInstagram,
   FaLinkedinIn,
   FaGithub,
   FaPhoneAlt,
@@ -13,16 +11,6 @@ import {
 import { useTranslate } from "@/locales/use-locales";
 
 export const SOCIALS = [
-  {
-    icon: FaFacebook,
-    label: "Facebook",
-    href: "https://www.facebook.com/profile.php?id=61579831973399",
-  },
-  {
-    icon: FaInstagram,
-    label: "Instagram",
-    href: "https://www.instagram.com/kodochdesign/",
-  },
   {
     icon: FaLinkedinIn,
     label: "LinkedIn",
