@@ -14,10 +14,6 @@ const FIGMA_EMBEDS = [
     titleKey: "figma.design7.title",
   },
 
-  {
-    src: "https://embed.figma.com/design/L7Vwr7ypRMxuGrZfo3o5bC/Skeninge-VVS?node-id=0-1&embed-host=share",
-    titleKey: "figma.design2.title",
-  },
 
   {
     src: "https://embed.figma.com/design/1PoUOOslnlnbY3KMLIlLwX/Untitled?node-id=0-1&embed-host=share",
@@ -35,18 +31,18 @@ export default function FigmaSection() {
 
   return (
     <section>
-      <h2 className="flex items-center gap-3 text-2xl font-medium text-white">
-        <FaFigma className="text-pink-500" />
+      <h2 className="flex items-center gap-3 font-serif text-3xl font-medium tracking-tight text-ink">
+        <FaFigma className="text-xl text-accent" aria-hidden />
         {t("figma.title")}
       </h2>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-2">
         {FIGMA_EMBEDS.map((embed) => (
           <div key={embed.src} className="card p-4 lg:p-6">
-            <h3 className="mb-4 text-base font-medium text-white">
+            <h3 className="mb-4 text-base font-medium text-ink">
               {t(embed.titleKey)}
             </h3>
-            <div className="relative w-full aspect-video overflow-hidden rounded-xl ring-1 ring-white/5">
+            <div className="relative w-full aspect-video overflow-hidden rounded-xl ring-1 ring-black/5">
               <iframe
                 className="absolute inset-0 w-full h-full"
                 src={embed.src}

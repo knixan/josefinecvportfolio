@@ -34,15 +34,15 @@ function Collapsible({
         onClick={() => onToggle(id)}
         aria-expanded={open}
         aria-controls={`${id}-panel`}
-        className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left hover:bg-white/[0.03] transition-colors"
+        className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left hover:bg-slate-50 transition-colors"
       >
-        <span className="flex items-center gap-3 text-lg font-medium text-pink-400">
+        <span className="flex items-center gap-3 text-lg font-medium text-ink [&>svg]:text-accent">
           {icon}
           {title}
         </span>
         <FaChevronRight
-          className={`shrink-0 text-xs text-slate-300 transition-transform duration-300 ${
-            open ? "rotate-90 text-pink-400" : ""
+          className={`shrink-0 text-xs text-slate-500 transition-transform duration-300 ${
+            open ? "rotate-90 text-accent" : ""
           }`}
         />
       </button>
@@ -53,7 +53,7 @@ function Collapsible({
         }`}
       >
         <div className="overflow-hidden">
-          <div className="border-t border-white/5 px-6 py-5">{children}</div>
+          <div className="border-t border-slate-200 px-6 py-5">{children}</div>
         </div>
       </div>
     </div>
@@ -102,12 +102,11 @@ export default function CV() {
     <div className="flex-1 min-w-0 space-y-14">
       {/* Hej hej! */}
       <section>
-        <h2 className="text-3xl font-medium text-white">
+        <h2 className="font-serif text-4xl font-medium tracking-tight text-ink">
           {t("aside.greeting")}
         </h2>
-        <span className="mt-3 block h-0.5 w-14 rounded-full bg-gradient-to-r from-pink-500 to-fuchsia-500" />
-        <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-300">
-          <p className="text-white">{t("aside.jobTitle")}</p>
+        <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-600">
+          <p className="font-medium text-ink">{t("aside.jobTitle")}</p>
           <p>{t("aside.bio2")}</p>
           <p>{t("aside.bio3")}</p>
           <p>{t("aside.bio4")}</p>
@@ -115,15 +114,15 @@ export default function CV() {
 
         {/* Primär stack */}
         <div className="card mt-8 p-6">
-          <h3 className="flex items-center gap-3 text-lg font-medium text-pink-400">
-            <FaCode />
+          <h3 className="flex items-center gap-3 text-lg font-medium text-ink">
+            <FaCode className="text-accent" />
             {t("aside.primaryStack")}
           </h3>
-          <div className="mt-4 grid gap-4 sm:grid-cols-3 sm:divide-x sm:divide-pink-500/30">
+          <div className="mt-4 grid gap-4 sm:grid-cols-3 sm:divide-x sm:divide-slate-200">
             {stack.map((item) => (
               <div key={item.label} className="sm:px-4 sm:first:pl-0">
-                <p className="text-sm font-medium text-white">{item.label}:</p>
-                <p className="mt-1 text-xs leading-relaxed text-slate-400">
+                <p className="text-sm font-medium text-ink">{item.label}:</p>
+                <p className="mt-1 text-xs leading-relaxed text-slate-500">
                   {item.value}
                 </p>
               </div>
@@ -140,19 +139,19 @@ export default function CV() {
             open={openApproach === "mindset"}
             onToggle={toggleApproach}
           >
-            <p className="text-sm leading-relaxed text-slate-300">
+            <p className="text-sm leading-relaxed text-slate-600">
               {t("approach.mindsetIntro")}
             </p>
             <div className="mt-5 space-y-4">
               {approachProjects.map((project) => (
                 <div
                   key={project.title}
-                  className="border-l-2 border-pink-500/70 pl-4"
+                  className="border-l-2 border-accent/40 pl-4"
                 >
-                  <h4 className="text-sm font-medium text-white">
+                  <h4 className="text-sm font-medium text-ink">
                     {project.title}
                   </h4>
-                  <p className="mt-1 text-sm leading-relaxed text-slate-400">
+                  <p className="mt-1 text-sm leading-relaxed text-slate-500">
                     {project.text}
                   </p>
                 </div>
@@ -171,10 +170,10 @@ export default function CV() {
               {workflow.map((step) => (
                 <li
                   key={step.title}
-                  className="border-l-2 border-pink-500/60 pl-4 text-sm leading-relaxed text-slate-300"
+                  className="border-l-2 border-accent/40 pl-4 text-sm leading-relaxed text-slate-600"
                 >
                   <span>
-                    <strong className="block font-medium text-white">{step.title}</strong>
+                    <strong className="block font-medium text-ink">{step.title}</strong>
                     <span className="mt-1 block">{step.description}</span>
                   </span>
                 </li>
@@ -186,12 +185,12 @@ export default function CV() {
 
       {/* Arbetslivserfarenhet */}
       <section>
-        <h2 className="flex items-center gap-3 text-2xl font-medium text-white">
-          <FaBriefcase className="text-pink-500" />
+        <h2 className="flex items-center gap-3 font-serif text-3xl font-medium tracking-tight text-ink">
+          <FaBriefcase className="text-xl text-accent" aria-hidden />
           {t("cv.workExperience")}
         </h2>
 
-        <ol className="relative mt-6 ml-2 space-y-3 border-l border-pink-500/40">
+        <ol className="relative mt-6 ml-2 space-y-3 border-l border-slate-300">
           {jobs.map((key) => {
             const bullets = t(`cv.jobs.${key}.bullets`, {
               returnObjects: true,
@@ -199,27 +198,27 @@ export default function CV() {
             const isOpen = openJob === key;
             return (
               <li key={key} className="relative pl-8">
-                <span className="absolute -left-[7px] top-6 h-3 w-3 rounded-full bg-pink-500 ring-4 ring-pink-500/20" />
+                <span className="absolute -left-[7px] top-6 h-3 w-3 rounded-full bg-accent ring-4 ring-accent/15" />
 
                 <div className="card overflow-hidden rounded-xl">
                   <button
                     type="button"
                     onClick={() => setOpenJob(isOpen ? null : key)}
                     aria-expanded={isOpen}
-                    className="flex w-full items-center justify-between gap-4 px-5 py-3.5 text-left hover:bg-white/[0.03] transition-colors"
+                    className="flex w-full items-center justify-between gap-4 px-5 py-3.5 text-left hover:bg-slate-50 transition-colors"
                   >
                     <span>
-                      <span className="block font-medium text-white">
+                      <span className="block font-medium text-ink">
                         {t(`cv.jobs.${key}.title`)}
                       </span>
-                      <span className="block text-sm text-slate-400">
+                      <span className="block text-sm text-slate-500">
                         {t(`cv.jobs.${key}.company`)} ·{" "}
                         {t(`cv.jobs.${key}.period`)}
                       </span>
                     </span>
                     <FaChevronRight
-                      className={`shrink-0 text-xs text-slate-300 transition-transform duration-300 ${
-                        isOpen ? "rotate-90 text-pink-400" : ""
+                      className={`shrink-0 text-xs text-slate-500 transition-transform duration-300 ${
+                        isOpen ? "rotate-90 text-accent" : ""
                       }`}
                     />
                   </button>
@@ -231,13 +230,13 @@ export default function CV() {
                   >
                     <div className="overflow-hidden">
                       {Array.isArray(bullets) && bullets.length > 0 && (
-                        <ul className="space-y-1.5 border-t border-white/5 px-5 py-4">
+                        <ul className="space-y-1.5 border-t border-slate-200 px-5 py-4">
                           {bullets.map((bullet, i) => (
                             <li
                               key={i}
-                              className="flex items-start gap-2 text-sm leading-relaxed text-slate-300"
+                              className="flex items-start gap-2 text-sm leading-relaxed text-slate-600"
                             >
-                              <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-pink-400" />
+                              <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent/70" />
                               {bullet}
                             </li>
                           ))}
@@ -254,8 +253,8 @@ export default function CV() {
 
       {/* Utbildning */}
       <section>
-        <h2 className="flex items-center gap-3 text-2xl font-medium text-white">
-          <FaGraduationCap className="text-pink-500" />
+        <h2 className="flex items-center gap-3 font-serif text-3xl font-medium tracking-tight text-ink">
+          <FaGraduationCap className="text-xl text-accent" aria-hidden />
           {t("cv.education")}
         </h2>
 
@@ -265,14 +264,14 @@ export default function CV() {
               returnObjects: true,
             }) as string[];
             return (
-              <div key={key} className="border-l-2 border-pink-500/70 pl-4">
-                <h3 className="text-sm font-medium text-white">
+              <div key={key} className="border-l-2 border-accent/40 pl-4">
+                <h3 className="text-sm font-medium text-ink">
                   {t(`cv.educations.${key}.title`)}
                 </h3>
-                <p className="mt-2 text-sm text-slate-300">
+                <p className="mt-2 text-sm text-slate-600">
                   {t(`cv.educations.${key}.period`)}
                 </p>
-                <p className="mt-2 text-xs text-slate-400">
+                <p className="mt-2 text-xs text-slate-500">
                   {t(`cv.educations.${key}.school`)}
                 </p>
 
@@ -281,9 +280,9 @@ export default function CV() {
                     {bullets.map((bullet, i) => (
                       <li
                         key={i}
-                        className="flex items-start gap-2 text-xs leading-relaxed text-slate-300"
+                        className="flex items-start gap-2 text-xs leading-relaxed text-slate-600"
                       >
-                        <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-pink-400" />
+                        <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent/70" />
                         {bullet}
                       </li>
                     ))}

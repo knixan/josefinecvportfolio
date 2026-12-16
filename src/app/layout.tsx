@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Outfit, Great_Vibes } from "next/font/google";
+import { Outfit, Fraunces } from "next/font/google";
 import "./globals.css";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -10,10 +10,10 @@ const outfit = Outfit({
   variable: "--font-outfit",
 });
 
-const greatVibes = Great_Vibes({
+const fraunces = Fraunces({
   subsets: ["latin"],
-  weight: "400",
-  variable: "--font-great-vibes",
+  style: ["normal", "italic"],
+  variable: "--font-fraunces",
 });
 
 export const metadata: Metadata = {
@@ -28,7 +28,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="sv" className={`${outfit.variable} ${greatVibes.variable}`}>
+    <html lang="sv" className={`${outfit.variable} ${fraunces.variable}`}>
       <body className="h-full font-sans m-0 p-0 bg-background text-foreground antialiased">
         <LocalizationProvider>
           <Navbar />

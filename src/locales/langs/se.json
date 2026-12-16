@@ -44,7 +44,7 @@
       },
       {
         "title": "skeningevvs.se",
-        "text": "Kunden ville ha en hemsida som ett visitkort, men hade inga bilder och lite information. Jag satte ihop ett förslag som de fick rätta och skapade illustrerade bilder: jobbilen med hunden i passagerarsätet, som alla i Skänninge känner igen. Resultatet blev en personlig sida för de lokala kunderna."
+        "text": "Kunden ville ha en hemsida, men hade inga bilder och lite information. Jag satte ihop ett förslag som de fick rätta och skapade illustrerade bilder: jobbilen med hunden i passagerarsätet, som alla i Skänninge känner igen. Resultatet blev en personlig sida för de lokala kunderna."
       },
       {
         "title": "Knegarloggen",
@@ -184,6 +184,7 @@
     ],
     "subtitle": "Ett urval av projekt jag har designat och byggt, från fullstack-applikationer med databas och betalning till hemsidor och UI-design i Figma.",
     "linkWebsite": "Webbsida",
+    "linkGithubSecondary": "GitHub: Loggen",
     "linkGithub": "GitHub",
     "linkFigma": "Figma",
     "tech": "Teknik:",
@@ -194,8 +195,8 @@
         "alt": "Workeatout"
       },
       "nathanget": {
-        "title": "Näthänget (Pågående projekt)",
-        "description": "Monorepo med pnpm och Turborepo, med webbapp i React och Vite, mobilapp i React Native/Expo och backend i ASP.NET Core med C#, Entity Framework Core och PostgreSQL.",
+        "title": "Näthänget – socialt nätverk för unga",
+        "description": "Ett socialt nätverk för unga från 13 år, där trygghet för minderåriga går före funktioner. Andra användare ser bara ålder, aldrig e-post eller födelsedatum, och närvaro visas bara som en summa per plats. Det byggs i ett monorepo med webbapp i React och Vite, mobilapp i React Native/Expo och ett API i ASP.NET Core med Identity, Entity Framework Core och PostgreSQL. Regler och gränser skrivs på ett ställe i C# och genereras som typer och zod-scheman till webben och mobilen. Inloggning med e-postverifiering och lösenordsåterställning är på plats, och fler funktioner byggs vidare.",
         "alt": "Näthänget"
       },
       "jonnyerikssonKonst": {
@@ -210,7 +211,7 @@
       },
       "knegarloggen": {
         "title": "Knegarloggen – tre SaaS-produkter i en plattform",
-        "description": "En modulär SaaS-plattform i ett pnpm-monorepo med tre branschanpassade produkter: Knegarloggen för hantverkare, Giggerloggen för frilansare och konsulter samt Hemfixloggen för städ- och trädgårdsföretag. Produkterna delar teknisk grund, affärslogik och paket för auth, Stripe och UI.",
+        "description": "En modulär SaaS-plattform med tre branschanpassade produkter i ett pnpm-monorepo: Knegarloggen för hantverkare med ROT-avdrag, Hemfixloggen för hushållsnära tjänster med RUT-avdrag och Giggerloggen för frilansare och konsulter. Produkterna delar all kod och skiljer sig bara i varumärke, startsida och skatteavdrag. De hanterar kunder, jobb, arbetstid, material och resor och skapar fakturor som PDF, med 30 dagars provperiod och prenumeration via Stripe. Plattformen växte ur loggverktyget jag byggde för Skeninge VVS och utvecklas vidare.",
         "alt": "Knegarloggen"
       },
       "bMovies": {
@@ -234,9 +235,9 @@
         "alt": "Kod och Design"
       },
       "skeningeVvs": {
-        "title": "Skeninge VVS AB",
-        "description": "Hemsida för Skeninge VVS AB i Skänninge.",
-        "alt": "Skeninge VVS AB"
+        "title": "Skeninge VVS AB – hemsida och jobblogg",
+        "description": "Hemsida och skräddarsytt verksamhetssystem för en lokal VVS-firma i Skänninge. Hemsidan har egna illustrationer, SEO och strukturerad data. Loggen är en mobilanpassad app där ägaren loggar jobb, arbetstid, material och resor direkt på plats, söker i Ahlsells prislistor och skapar offerter och fakturor som PDF – med ROT-avdrag, omvänd moms och kreditfakturor. Kundregister, lager och statistik ingår, och fakturaberäkningarna är enhetstestade och körs i CI.",
+        "alt": "Skeninge VVS AB:s hemsida visad på dator, surfplatta och mobil"
       },
       "sweettimeUf": {
         "title": "Sweettime-UF",
@@ -245,6 +246,8 @@
       }
     },
     "featuredTitle": "Utvalda projekt",
+    "ongoing": "Pågående",
+    "viewProject": "Visa projekt",
     "seeAll": "Se alla projekt",
     "scrollToProjects": "Se mina projekt",
     "closeImage": "Stäng bild"
@@ -266,9 +269,6 @@
     "title": "Design & Prototyper",
     "design1": {
       "title": "UI-design i Figma"
-    },
-    "design2": {
-      "title": "Skeninge VVS: UI-design i Figma"
     },
     "design4": {
       "title": "Folkets Hus i Tranås: UI Design in Figma (In progress)"

@@ -9,26 +9,43 @@ export default function DevelopmentJourney() {
   const phases = t("journey.phases", { returnObjects: true }) as Phase[];
 
   return (
-    <section aria-labelledby="journey-title" className="max-w-7xl mx-auto px-4 sm:px-8 pt-12 lg:pt-20">
-      <div className="max-w-3xl">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-pink-300">
-          {t("journey.eyebrow")}
-        </p>
-        <h2 id="journey-title" className="mt-3 text-3xl sm:text-4xl font-medium text-white">
-          {t("journey.title")}
-        </h2>
-        <p className="mt-4 text-base leading-relaxed text-slate-300">
+    <section
+      aria-labelledby="journey-title"
+      className="max-w-7xl mx-auto px-4 sm:px-8 pt-20 lg:pt-28"
+    >
+      <div className="grid gap-4 lg:grid-cols-[1fr_1.2fr] lg:items-end lg:gap-12">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+            {t("journey.eyebrow")}
+          </p>
+          <h2
+            id="journey-title"
+            className="mt-3 font-serif text-3xl sm:text-4xl font-medium tracking-tight text-ink"
+          >
+            {t("journey.title")}
+          </h2>
+        </div>
+        <p className="text-base leading-relaxed text-slate-600">
           {t("journey.intro")}
         </p>
       </div>
-      <div className="mt-8 grid gap-4 md:grid-cols-3">
-        {phases.map((phase) => (
-          <article key={phase.title} className="card p-6">
-            <h3 className="text-xl font-medium text-white">{phase.title}</h3>
-            <p className="mt-3 text-sm leading-relaxed text-slate-300">{phase.description}</p>
-          </article>
+
+      <ol className="mt-10 grid border-y border-slate-300/80 md:grid-cols-3 md:divide-x md:divide-slate-300/80">
+        {phases.map((phase, i) => (
+          <li
+            key={phase.title}
+            className="py-7 md:px-8 md:first:pl-0 md:last:pr-0 border-t border-slate-300/80 first:border-t-0 md:border-t-0"
+          >
+            <span className="font-serif text-2xl font-medium text-accent">
+              {String(i + 1).padStart(2, "0")}
+            </span>
+            <h3 className="mt-2 text-lg font-medium text-ink">{phase.title}</h3>
+            <p className="mt-2 text-sm leading-relaxed text-slate-600">
+              {phase.description}
+            </p>
+          </li>
         ))}
-      </div>
+      </ol>
     </section>
   );
 }

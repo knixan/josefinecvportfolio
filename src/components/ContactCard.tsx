@@ -23,9 +23,9 @@ export default function ContactCard() {
   const { t } = useTranslate();
 
   return (
-    <div className="card p-6">
+    <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
       <h3 className="flex items-center gap-3 text-lg font-medium text-white">
-        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-pink-500 to-fuchsia-600">
+        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-accent">
           <FaEnvelope className="text-xs text-white" />
         </span>
         {t("footer.contact")}
@@ -40,7 +40,7 @@ export default function ContactCard() {
 
       <ul className="mt-4 space-y-2 text-sm text-slate-300">
         <li className="flex items-center gap-3">
-          <FaPhoneAlt className="text-xs text-pink-400" />
+          <FaPhoneAlt className="text-xs text-accent-light" />
           <a
             href="tel:+46762484234"
             className="hover:text-white transition-colors"
@@ -49,7 +49,7 @@ export default function ContactCard() {
           </a>
         </li>
         <li className="flex items-center gap-3">
-          <FaRegEnvelope className="text-xs text-pink-400" />
+          <FaRegEnvelope className="text-xs text-accent-light" />
           <a
             href="mailto:josefineeriksson@live.se"
             className="hover:text-white transition-colors"
@@ -58,7 +58,7 @@ export default function ContactCard() {
           </a>
         </li>
         <li className="flex items-center gap-3">
-          <FaMapMarkerAlt className="text-xs text-pink-400" />
+          <FaMapMarkerAlt className="text-xs text-accent-light" />
           {t("aside.location")}
         </li>
       </ul>
@@ -74,7 +74,7 @@ export default function ContactCard() {
             aria-label={social.label}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-lg text-slate-300 hover:text-pink-400 transition-colors"
+            className="text-lg text-slate-300 hover:text-white transition-colors"
           >
             <social.icon />
           </a>

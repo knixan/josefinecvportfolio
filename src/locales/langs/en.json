@@ -44,7 +44,7 @@
       },
       {
         "title": "skeningevvs.se",
-        "text": "The client wanted a website that works like a business card, but had no photos and little information. I put together a proposal for them to correct and created illustrations: the work van with the dog in the passenger seat, which everyone in Skänninge recognises. The result was a personal site for their local customers."
+        "text": "The client wanted a website, but had no photos and little information. I put together a proposal for them to correct and created illustrations: the work van with the dog in the passenger seat, which everyone in Skänninge recognises. The result was a personal site for their local customers."
       },
       {
         "title": "Knegarloggen",
@@ -184,6 +184,7 @@
     ],
     "subtitle": "A selection of projects I have designed and built, from fullstack applications with databases and payments to websites and UI design in Figma.",
     "linkWebsite": "Website",
+    "linkGithubSecondary": "GitHub: Log app",
     "linkGithub": "GitHub",
     "linkFigma": "Figma",
     "tech": "Tech:",
@@ -194,8 +195,8 @@
         "alt": "Workeatout"
       },
       "nathanget": {
-        "title": "Näthänget (Work in progress)",
-        "description": "Monorepo with pnpm and Turborepo, featuring a React and Vite web app, a React Native/Expo mobile app, and an ASP.NET Core backend in C# with Entity Framework Core and PostgreSQL.",
+        "title": "Näthänget – social network for young people",
+        "description": "A social network for young people aged 13 and up, where safety for minors comes before features. Other users only see age, never email or date of birth, and presence is only shown as a total per place. It is built in a monorepo with a React and Vite web app, a React Native/Expo mobile app and an ASP.NET Core API with Identity, Entity Framework Core and PostgreSQL. Rules and limits are written once in C# and generated as types and zod schemas for the web and mobile apps. Sign-in with email verification and password reset is in place, and more features are being built.",
         "alt": "Näthänget"
       },
       "jonnyerikssonKonst": {
@@ -210,7 +211,7 @@
       },
       "knegarloggen": {
         "title": "Knegarloggen – three SaaS products in one platform",
-        "description": "A modular SaaS platform in a pnpm monorepo with three industry-specific products: Knegarloggen for tradespeople, Giggerloggen for freelancers and consultants, and Hemfixloggen for cleaning and gardening businesses. The products share technical foundations, business logic and packages for auth, Stripe and UI.",
+        "description": "A modular SaaS platform with three industry-specific products in a pnpm monorepo: Knegarloggen for tradespeople with ROT deduction, Hemfixloggen for household services with RUT deduction, and Giggerloggen for freelancers and consultants. The products share all code and differ only in branding, landing page and tax deduction. They handle customers, jobs, hours, materials and trips and create invoices as PDF, with a 30-day trial and subscription via Stripe. The platform grew out of the log tool I built for Skeninge VVS and is still being developed.",
         "alt": "Knegarloggen"
       },
       "bMovies": {
@@ -234,9 +235,9 @@
         "alt": "Kod och Design"
       },
       "skeningeVvs": {
-        "title": "Skeninge VVS AB",
-        "description": "Website for Skeninge VVS AB in Skänninge.",
-        "alt": "Skeninge VVS AB"
+        "title": "Skeninge VVS AB – website and job log",
+        "description": "Website and a custom business system for a local plumbing company in Skänninge. The website has custom illustrations, SEO and structured data. The log is a mobile-first app where the owner logs jobs, hours, materials and trips on site, searches Ahlsell price lists and creates quotes and invoices as PDF – with ROT tax deduction, reverse-charge VAT and credit notes. A customer register, stock and statistics are included, and the invoice calculations are unit tested and run in CI.",
+        "alt": "The Skeninge VVS AB website shown on desktop, tablet and mobile"
       },
       "sweettimeUf": {
         "title": "Sweettime-UF",
@@ -245,6 +246,8 @@
       }
     },
     "featuredTitle": "Featured projects",
+    "ongoing": "In progress",
+    "viewProject": "View project",
     "seeAll": "See all projects",
     "scrollToProjects": "See my projects",
     "closeImage": "Close image"
@@ -266,9 +269,6 @@
     "title": "Design & Prototypes",
     "design1": {
       "title": "UI Design in Figma"
-    },
-    "design2": {
-      "title": "Skeninge VVS: UI Design in Figma"
     },
     "design4": {
       "title": "Folk House in Tranås: UI Design in Figma (In progress)"

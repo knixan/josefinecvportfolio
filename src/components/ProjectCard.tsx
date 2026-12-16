@@ -16,7 +16,9 @@ interface ProjectCardProps {
   tech: string;
   projectLink?: string;
   codeLink?: string;
+  secondaryCodeLink?: string;
   figmaLink?: string;
+  ongoing?: boolean;
   index: number;
 }
 
@@ -29,7 +31,9 @@ export default function ProjectCard({
   tech,
   projectLink,
   codeLink,
+  secondaryCodeLink,
   figmaLink,
+  ongoing = false,
   index,
 }: ProjectCardProps) {
   const [isImageModalOpen, setIsImageModalOpen] = useState(false);
@@ -66,7 +70,7 @@ export default function ProjectCard({
   return (
     <>
       <article
-        className={`card group flex flex-col md:flex-row gap-8 lg:gap-12 items-center p-5 lg:p-8 transition-all duration-300 hover:border-pink-400/30 ${
+        className={`card group flex flex-col md:flex-row gap-8 lg:gap-12 items-center p-5 lg:p-8 transition-all duration-300 hover:border-black/15 ${
           isReversed ? "md:flex-row-reverse" : ""
         }`}
       >
@@ -88,8 +92,8 @@ export default function ProjectCard({
             className="transition-transform duration-700 group-hover/image:scale-[1.03]"
           />
 
-          <div className="absolute inset-0 bg-[#140a22]/30 opacity-0 group-hover/image:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-            <div className="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-pink-500 to-fuchsia-600 shadow-lg shadow-pink-500/40 scale-90 group-hover/image:scale-100 transition-transform duration-300">
+          <div className="absolute inset-0 bg-ink/25 opacity-0 group-hover/image:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+            <div className="flex h-11 w-11 items-center justify-center rounded-full bg-ink shadow-lg shadow-black/30 scale-90 group-hover/image:scale-100 transition-transform duration-300">
               <FaExpandAlt className="text-white text-sm" />
             </div>
           </div>
@@ -98,19 +102,26 @@ export default function ProjectCard({
         {/* Textinnehåll */}
         <div className="w-full md:w-[40%] flex flex-col justify-between h-full space-y-6">
           <div>
-            <span className="text-sm font-medium tracking-[0.2em] text-pink-400/80">
-              {String(index + 1).padStart(2, "0")}
-            </span>
-            <h3 className="mt-1 text-2xl font-medium text-white tracking-tight">
+            <div className="flex items-center gap-3">
+              <span className="font-serif text-lg font-medium text-accent">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              {ongoing && (
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-medium text-accent">
+                  <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-accent" />
+                  {t("portfolio.ongoing")}
+                </span>
+              )}
+            </div>
+            <h3 className="mt-1 font-serif text-2xl sm:text-3xl font-medium text-ink tracking-tight">
               {title}
             </h3>
-            <span className="mt-3 block h-0.5 w-12 rounded-full bg-gradient-to-r from-pink-500 to-fuchsia-500" />
-            <p className="mt-4 text-slate-300 text-sm leading-relaxed">
+            <p className="mt-4 text-slate-600 text-sm leading-relaxed">
               {description}
             </p>
           </div>
 
-          <div className="space-y-5 pt-5 border-t border-white/5">
+          <div className="space-y-5 pt-5 border-t border-slate-200">
             {/* Länkar */}
             <div className="flex flex-wrap gap-3">
               {projectLink && (
@@ -118,7 +129,7 @@ export default function ProjectCard({
                   href={projectLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-pink-500 to-fuchsia-500 px-5 py-2.5 text-xs font-semibold text-white shadow-lg shadow-pink-500/30 hover:brightness-110 transition-all"
+                  className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-xs font-semibold text-white hover:bg-[#4c37c4] transition-colors"
                 >
                   <FaGlobe className="text-sm" />
                   {t("portfolio.linkWebsite")}
@@ -129,10 +140,21 @@ export default function ProjectCard({
                   href={codeLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-pink-400/70 px-5 py-2.5 text-xs font-semibold text-white hover:bg-pink-500/10 transition-colors"
+                  className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-5 py-2.5 text-xs font-semibold text-ink hover:border-ink hover:bg-slate-50 transition-colors"
                 >
-                  <FaGithub className="text-sm text-pink-300" />
+                  <FaGithub className="text-sm text-slate-500" />
                   {t("portfolio.linkGithub")}
+                </Link>
+              )}
+              {secondaryCodeLink && (
+                <Link
+                  href={secondaryCodeLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-5 py-2.5 text-xs font-semibold text-ink hover:border-ink hover:bg-slate-50 transition-colors"
+                >
+                  <FaGithub className="text-sm text-slate-500" />
+                  {t("portfolio.linkGithubSecondary")}
                 </Link>
               )}
               {figmaLink && (
@@ -140,9 +162,9 @@ export default function ProjectCard({
                   href={figmaLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-pink-400/70 px-5 py-2.5 text-xs font-semibold text-white hover:bg-pink-500/10 transition-colors"
+                  className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-5 py-2.5 text-xs font-semibold text-ink hover:border-ink hover:bg-slate-50 transition-colors"
                 >
-                  <FaFigma className="text-sm text-pink-300" />
+                  <FaFigma className="text-sm text-slate-500" />
                   {t("portfolio.linkFigma")}
                 </Link>
               )}
@@ -153,14 +175,14 @@ export default function ProjectCard({
               {getTechIcons(tech).map((techItem) => (
                 <span
                   key={techItem.name}
-                  className="flex items-center gap-1.5 rounded-full border border-pink-400/20 bg-white/[0.03] px-3 py-1"
+                  className="flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-slate-500"
                   title={techItem.name}
                 >
                   <techItem.icon
                     className="text-xs"
                     style={{ color: techItem.color }}
                   />
-                  <span className="text-slate-300 text-[11px] font-medium">
+                  <span className="text-slate-600 text-[11px] font-medium">
                     {techItem.name}
                   </span>
                 </span>
@@ -179,7 +201,7 @@ export default function ProjectCard({
           className="fixed inset-0 z-50 flex items-center justify-center p-4"
         >
           <div
-            className="absolute inset-0 bg-[#140a22]/90 backdrop-blur-md"
+            className="absolute inset-0 bg-ink/90 backdrop-blur-md"
             onClick={() => setIsImageModalOpen(false)}
           ></div>
           <div className="relative max-w-6xl max-h-[85vh] w-full h-full flex flex-col items-center justify-center z-10">
@@ -187,12 +209,12 @@ export default function ProjectCard({
               ref={closeButtonRef}
               type="button"
               onClick={() => setIsImageModalOpen(false)}
-              className="absolute -top-12 right-0 text-slate-300 hover:text-pink-400 transition-colors p-2"
+              className="absolute -top-12 right-0 text-slate-300 hover:text-white transition-colors p-2"
               aria-label={t("portfolio.closeImage")}
             >
               <FaTimes className="text-xl" />
             </button>
-            <div className="relative border border-pink-400/20 rounded-xl p-2 shadow-2xl max-w-full max-h-full">
+            <div className="relative border border-white/10 bg-white rounded-xl p-2 shadow-2xl max-w-full max-h-full">
               <Image
                 src={image}
                 alt={alt}
