@@ -1,8 +1,9 @@
 "use client";
 
+import { useEffect, useId, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FaArrowRight, FaGithub } from "react-icons/fa";
+import { FaArrowRight, FaChevronDown, FaGithub } from "react-icons/fa";
 import { FEATURED_KEYS, PROJECT_DATA } from "./portfolio";
 import { useTranslate } from "@/locales/use-locales";
 
@@ -16,6 +17,22 @@ function FeaturedCard({
   const { t } = useTranslate();
   const data = PROJECT_DATA[projectKey];
   const href = data.projectLink ?? data.codeLink;
+  const description = t(`portfolio.projects.${projectKey}.description`);
+  const descriptionId = useId();
+  const descriptionRef = useRef<HTMLParagraphElement>(null);
+  const [expanded, setExpanded] = useState(false);
+  const [clamped, setClamped] = useState(false);
+
+  // Visa knappen bara när texten faktiskt kortas av vid aktuell bredd
+  useEffect(() => {
+    const el = descriptionRef.current;
+    if (!el || expanded) return;
+    const measure = () => setClamped(el.scrollHeight > el.clientHeight + 1);
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [description, expanded]);
 
   return (
     <article className="group relative flex flex-col">
@@ -48,12 +65,29 @@ function FeaturedCard({
           {t(`portfolio.projects.${projectKey}.title`)}
         </h3>
         <p
+          ref={descriptionRef}
+          id={descriptionId}
           className={`mt-2 text-slate-600 leading-relaxed ${
-            large ? "text-base line-clamp-3" : "text-sm line-clamp-2"
-          }`}
+            large ? "text-base" : "text-sm"
+          } ${expanded ? "" : large ? "line-clamp-3" : "line-clamp-2"}`}
         >
-          {t(`portfolio.projects.${projectKey}.description`)}
+          {description}
         </p>
+        {(clamped || expanded) && (
+          <button
+            type="button"
+            onClick={() => setExpanded((v) => !v)}
+            aria-expanded={expanded}
+            aria-controls={descriptionId}
+            className="relative z-10 mt-1 inline-flex items-center gap-1.5 rounded text-sm font-medium text-slate-500 hover:text-ink transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+          >
+            {expanded ? t("portfolio.readLess") : t("portfolio.readMore")}
+            <FaChevronDown
+              aria-hidden
+              className={`text-[10px] transition-transform ${expanded ? "rotate-180" : ""}`}
+            />
+          </button>
+        )}
 
         <div className="mt-3 flex items-center gap-5">
           {href && (

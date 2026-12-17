@@ -1,4 +1,4 @@
-# Josefine — CV och Portfolio
+# Josefine CV och Portfolio
 
 En personlig CV- och portfoliowebbplats byggd med Next.js, TypeScript och Tailwind CSS. Projektet är avsett att presentera erfarenhet, projekt och kontaktuppgifter på ett modernt, responsivt sätt.
 
@@ -35,10 +35,10 @@ Se en skärmbild i repositoryt: `screenshot.png`. Kör projektet lokalt för ful
 
 ## Struktur
 
-- `app/` — Next.js App Router-sidor
-- `components/` — återanvändbara React-komponenter (kort, header, footer)
-- `public/` — statiska tillgångar (bilder, ikoner)
-- `src/data/` — exempeldata för portfolio
+- `app/`: Next.js App Router-sidor
+- `components/`: återanvändbara React-komponenter (kort, header, footer)
+- `public/`: statiska tillgångar (bilder, ikoner)
+- `src/data/`: exempeldata för portfolio
 
 ## Distribution
 

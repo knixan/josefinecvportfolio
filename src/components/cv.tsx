@@ -1,48 +1,46 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import {
   FaBriefcase,
   FaGraduationCap,
   FaCode,
   FaChevronRight,
-  FaLightbulb,
-  FaProjectDiagram,
 } from "react-icons/fa";
 import type { ReactNode } from "react";
+import { FiChevronDown } from "react-icons/fi";
 import { useTranslate } from "@/locales/use-locales";
 
 function Collapsible({
   id,
-  icon,
   title,
   open,
   onToggle,
   children,
 }: {
   id: string;
-  icon: ReactNode;
   title: string;
   open: boolean;
   onToggle: (id: string) => void;
   children: ReactNode;
 }) {
   return (
-    <div className="card overflow-hidden rounded-xl">
+    <div className="overflow-hidden rounded-2xl border border-white/80 bg-[linear-gradient(100deg,#efecfb_0%,#f4f2fc_55%,#f6f5fc_100%)] shadow-[0_1px_2px_rgba(17,19,27,0.04),0_10px_28px_-18px_rgba(91,69,214,0.35)]">
       <button
         type="button"
         onClick={() => onToggle(id)}
         aria-expanded={open}
         aria-controls={`${id}-panel`}
-        className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left hover:bg-slate-50 transition-colors"
+        className="flex w-full items-center justify-between gap-4 rounded-2xl px-6 py-4 text-left transition-colors hover:bg-white/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset"
       >
-        <span className="flex items-center gap-3 text-lg font-medium text-ink [&>svg]:text-accent">
-          {icon}
+        <span className="font-serif text-lg font-medium tracking-tight text-ink">
           {title}
         </span>
-        <FaChevronRight
-          className={`shrink-0 text-xs text-slate-500 transition-transform duration-300 ${
-            open ? "rotate-90 text-accent" : ""
+        <FiChevronDown
+          aria-hidden
+          className={`shrink-0 text-lg text-ink transition-transform duration-300 ${
+            open ? "rotate-180" : ""
           }`}
         />
       </button>
@@ -53,7 +51,7 @@ function Collapsible({
         }`}
       >
         <div className="overflow-hidden">
-          <div className="border-t border-slate-200 px-6 py-5">{children}</div>
+          <div className="border-t border-white/80 px-6 py-5">{children}</div>
         </div>
       </div>
     </div>
@@ -88,13 +86,21 @@ export default function CV() {
   const stack = [
     {
       label: "Frontend",
-      value:
-        "React, Next.js, Vite, React Native, TanStack, Tailwind CSS, Shadcn, Zod",
+      items: [
+        "React",
+        "Next.js",
+        "Vite",
+        "React Native",
+        "TanStack",
+        "Tailwind CSS",
+        "Shadcn",
+        "Zod",
+      ],
     },
-    { label: "Backend", value: "Node.js, Hono, TypeScript" },
+    { label: "Backend", items: ["Node.js", "Hono", "TypeScript"] },
     {
       label: t("aside.stackDatabase"),
-      value: "PostgreSQL, Prisma, Supabase, Docker",
+      items: ["PostgreSQL", "Prisma", "Supabase", "Docker"],
     },
   ];
 
@@ -102,14 +108,30 @@ export default function CV() {
     <div className="flex-1 min-w-0 space-y-14">
       {/* Hej hej! */}
       <section>
-        <h2 className="font-serif text-4xl font-medium tracking-tight text-ink">
-          {t("aside.greeting")}
-        </h2>
-        <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-600">
-          <p className="font-medium text-ink">{t("aside.jobTitle")}</p>
-          <p>{t("aside.bio2")}</p>
-          <p>{t("aside.bio3")}</p>
-          <p>{t("aside.bio4")}</p>
+        <div className="grid gap-6 sm:grid-cols-[minmax(0,1fr)_auto] sm:gap-8">
+          <div>
+            <h2 className="font-serif text-4xl font-medium tracking-tight text-ink">
+              {t("aside.greeting")}
+            </h2>
+            <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-600">
+              <p className="font-medium text-ink">{t("aside.jobTitle")}</p>
+              <p>{t("aside.bio2")}</p>
+              <p>{t("aside.bio3")}</p>
+              <p>{t("aside.bio4")}</p>
+            </div>
+          </div>
+
+          {/* Porträtt, frilagt mot en ljuslila yta. Ramen har bildens
+              proportioner så att de avskurna kanterna följer ramen. */}
+          <div className="relative order-first aspect-[1086/1449] w-40 overflow-hidden rounded-2xl bg-[#eeebfb] ring-1 ring-black/[0.06] sm:order-none sm:mt-1 sm:w-48 lg:w-52">
+            <Image
+              src="/image/josefine.webp"
+              alt="Josefine Eriksson"
+              fill
+              sizes="(max-width: 640px) 160px, (max-width: 1024px) 192px, 208px"
+              className="object-cover object-bottom"
+            />
+          </div>
         </div>
 
         {/* Primär stack */}
@@ -121,10 +143,17 @@ export default function CV() {
           <div className="mt-4 grid gap-4 sm:grid-cols-3 sm:divide-x sm:divide-slate-200">
             {stack.map((item) => (
               <div key={item.label} className="sm:px-4 sm:first:pl-0">
-                <p className="text-sm font-medium text-ink">{item.label}:</p>
-                <p className="mt-1 text-xs leading-relaxed text-slate-500">
-                  {item.value}
-                </p>
+                <p className="text-sm font-medium text-ink">{item.label}</p>
+                <ul className="mt-2.5 flex flex-wrap gap-1.5">
+                  {item.items.map((tech) => (
+                    <li
+                      key={tech}
+                      className="rounded-full bg-[#eeebfb] px-2.5 py-1 text-xs font-medium text-slate-700"
+                    >
+                      {tech}
+                    </li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>
@@ -134,7 +163,6 @@ export default function CV() {
         <div className="mt-4 space-y-3">
           <Collapsible
             id="mindset"
-            icon={<FaLightbulb />}
             title={t("approach.mindsetTitle")}
             open={openApproach === "mindset"}
             onToggle={toggleApproach}
@@ -161,7 +189,6 @@ export default function CV() {
 
           <Collapsible
             id="workflow"
-            icon={<FaProjectDiagram />}
             title={t("approach.workflowTitle")}
             open={openApproach === "workflow"}
             onToggle={toggleApproach}

@@ -45,7 +45,7 @@ export const PROJECT_DATA: Record<
   }
 > = {
   jobbsamlaren: {
-    image: "/image/mockupbilder/jobbsamlaren.png",
+    image: "/image/mockupbilder/jobbsamlaren.webp",
     tech: "React, Next.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, Zod, BetterAuth, Gemini AI, Vitest",
     categories: ["apps"],
     projectLink: "https://jobbsamlaren.se/",
@@ -54,7 +54,7 @@ export const PROJECT_DATA: Record<
       "https://www.figma.com/design/0PYh08ny8G7AgHuqeA41jV/Jobbsamlaren?node-id=0-1",
   },
   workeatout: {
-    image: "/image/mockupbilder/workeatout.png",
+    image: "/image/mockupbilder/workeatout.webp",
     tech: "React, Next.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, pnpm, Zod, BetterAuth, Resend, UploadThing, Gemini AI, Vitest, PWA",
     categories: ["apps"],
     projectLink: "https://workeatout.se/",
@@ -63,21 +63,21 @@ export const PROJECT_DATA: Record<
       "https://www.figma.com/design/LvCzsWhQHvI5p4MbcXCSa8/workeatout?node-id=0-1",
   },
   nathanget: {
-    image: "/image/mockupbilder/näthänget.png",
+    image: "/image/mockupbilder/näthänget.webp",
     tech: "React Vite, React Native, Expo, ASP.NET Core, C#, TypeScript, PostgreSQL, Entity Framework Core, pnpm, Turborepo",
     categories: ["apps"],
     codeLink: "https://github.com/knixan/nathanget-monorepo",
     ongoing: true,
   },
   jonnyerikssonKonst: {
-    image: "/image/mockupbilder/jonnykonst.png",
+    image: "/image/mockupbilder/jonnykonst.webp",
     tech: "React, Next.js, Node.js, TypeScript, Tailwind CSS, Shadcn, Sanity CMS, PostgreSQL, Prisma, Stripe",
     categories: ["apps"],
     projectLink: "https://jonnyeriksson-konst.vercel.app/",
     codeLink: "https://github.com/knixan/jonnyeriksson-konst",
   },
   knegarloggen: {
-    image: "/image/mockupbilder/knegarloggen.png",
+    image: "/image/mockupbilder/knegarloggen.webp",
     tech: "React, Next.js, Node.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, pnpm, Zod, BetterAuth, Stripe, Nodmailer",
     categories: ["apps"],
     codeLink: "https://github.com/knixan/knegarloggen",
@@ -86,7 +86,7 @@ export const PROJECT_DATA: Record<
   },
 
   skeningeVvs: {
-    image: "/image/mockupbilder/skeningevvs.png",
+    image: "/image/mockupbilder/skeningevvs.webp",
     tech: "React, Next.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, Zod, BetterAuth, UploadThing, Vitest",
     categories: ["websites", "apps"],
     projectLink: "https://skeningevvs.se/",
@@ -97,21 +97,21 @@ export const PROJECT_DATA: Record<
   },
 
   kladerEfterVader: {
-    image: "/image/mockupbilder/kladereftervader.png",
+    image: "/image/mockupbilder/kladereftervader.webp",
     tech: "React, Next.js, Node.js, TypeScript, Tailwind CSS, OpenWeatherMap API",
     categories: ["websites"],
     projectLink: "https://kladereftervader.vercel.app/",
     codeLink: "https://github.com/knixan/kladereftervader",
   },
   bMovies: {
-    image: "/image/mockupbilder/b-movies.png",
+    image: "/image/mockupbilder/b-movies.webp",
     tech: "React, Next.js, Node.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma, Zod, BetterAuth",
     categories: ["apps"],
     codeLink: "https://github.com/knixan/b-movies",
     projectLink: "https://b-movies.vercel.app/",
   },
   motionzone: {
-    image: "/image/mockupbilder/mozionzone.png",
+    image: "/image/mockupbilder/mozionzone.webp",
     tech: "React, Next.js, Node.js, TypeScript, Tailwind CSS, Shadcn, PostgreSQL, Prisma",
     categories: ["apps"],
     projectLink: "https://motionzoneworld.com/",
@@ -119,14 +119,14 @@ export const PROJECT_DATA: Record<
   },
 
   sweettimeUf: {
-    image: "/image/mockupbilder/sweettime.png",
+    image: "/image/mockupbilder/sweettime.webp",
     tech: "React, Next.js, Node.js, TypeScript, Tailwind CSS, Prisma, PostgreSQL, Sanity CMS, Zod, BetterAuth, Shadcn, Nodmailer",
     categories: ["apps"],
     projectLink: "https://sweettimeuf.vercel.app/",
     codeLink: "https://github.com/knixan/sweettimeuf",
   },
   kodochdesign: {
-    image: "/image/mockupbilder/kodochdesign.png",
+    image: "/image/mockupbilder/kodochdesign.webp",
     tech: "React, Next.js, Node.js, TypeScript, Tailwind CSS, Shadcn",
     categories: ["websites"],
     projectLink: "https://kodochdesign.se/",

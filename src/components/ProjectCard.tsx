@@ -74,7 +74,7 @@ export default function ProjectCard({
           isReversed ? "md:flex-row-reverse" : ""
         }`}
       >
-        {/* Bildbehållare - Optimerad för breda panoramabilder */}
+        {/* Bildbehållare, optimerad för breda panoramabilder */}
         <button
           ref={imageButtonRef}
           type="button"

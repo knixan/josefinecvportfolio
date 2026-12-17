@@ -195,7 +195,7 @@
         "alt": "Workeatout"
       },
       "nathanget": {
-        "title": "Näthänget – social network for young people",
+        "title": "Näthänget: social network for young people",
         "description": "A social network for young people aged 13 and up, where safety for minors comes before features. Other users only see age, never email or date of birth, and presence is only shown as a total per place. It is built in a monorepo with a React and Vite web app, a React Native/Expo mobile app and an ASP.NET Core API with Identity, Entity Framework Core and PostgreSQL. Rules and limits are written once in C# and generated as types and zod schemas for the web and mobile apps. Sign-in with email verification and password reset is in place, and more features are being built.",
         "alt": "Näthänget"
       },
@@ -205,12 +205,12 @@
         "alt": "Jonny Eriksson Konst"
       },
       "jobbsamlaren": {
-        "title": "Jobbsamlaren – AI-powered job search",
+        "title": "Jobbsamlaren: AI-powered job search",
         "description": "A web app that gathers job listings from multiple sources and uses AI to match and rank them against the user's search profiles. The AI reviews the CV, suggests search profiles and writes cover letters tailored to each listing. Users connect their own Gemini API key, which is stored encrypted with AES-256-GCM.",
         "alt": "Jobbsamlaren"
       },
       "knegarloggen": {
-        "title": "Knegarloggen – three SaaS products in one platform",
+        "title": "Knegarloggen: three SaaS products in one platform",
         "description": "A modular SaaS platform with three industry-specific products in a pnpm monorepo: Knegarloggen for tradespeople with ROT deduction, Hemfixloggen for household services with RUT deduction, and Giggerloggen for freelancers and consultants. The products share all code and differ only in branding, landing page and tax deduction. They handle customers, jobs, hours, materials and trips and create invoices as PDF, with a 30-day trial and subscription via Stripe. The platform grew out of the log tool I built for Skeninge VVS and is still being developed.",
         "alt": "Knegarloggen"
       },
@@ -235,8 +235,8 @@
         "alt": "Kod och Design"
       },
       "skeningeVvs": {
-        "title": "Skeninge VVS AB – website and job log",
-        "description": "Website and a custom business system for a local plumbing company in Skänninge. The website has custom illustrations, SEO and structured data. The log is a mobile-first app where the owner logs jobs, hours, materials and trips on site, searches Ahlsell price lists and creates quotes and invoices as PDF – with ROT tax deduction, reverse-charge VAT and credit notes. A customer register, stock and statistics are included, and the invoice calculations are unit tested and run in CI.",
+        "title": "Skeninge VVS AB: website and job log",
+        "description": "Website and a custom business system for a local plumbing company in Skänninge. The website has custom illustrations, SEO and structured data. The log is a mobile-first app where the owner logs jobs, hours, materials and trips on site, searches Ahlsell price lists and creates quotes and invoices as PDF, with ROT tax deduction, reverse-charge VAT and credit notes. A customer register, stock and statistics are included, and the invoice calculations are unit tested and run in CI.",
         "alt": "The Skeninge VVS AB website shown on desktop, tablet and mobile"
       },
       "sweettimeUf": {
@@ -248,6 +248,8 @@
     "featuredTitle": "Featured projects",
     "ongoing": "In progress",
     "viewProject": "View project",
+    "readMore": "Read more",
+    "readLess": "Show less",
     "seeAll": "See all projects",
     "scrollToProjects": "See my projects",
     "closeImage": "Close image"
@@ -285,21 +287,20 @@
     "backToTop": "Back to top"
   },
   "journey": {
-    "eyebrow": "The full development journey",
-    "title": "From problem to product in production",
-    "intro": "I take responsibility for the whole journey: understanding the need, designing and building the solution, and making sure it works after launch.",
+    "title": "The full development journey",
+    "subtitle": "From problem to product in production.",
     "phases": [
       {
         "title": "Understand & plan",
-        "description": "I analyse user needs and business requirements, choose the architecture and plan the work."
+        "description": "Analyse needs, goals and constraints."
       },
       {
         "title": "Design & build",
-        "description": "I create usable interfaces and develop frontend, backend and integrations, with AI supporting the workflow."
+        "description": "Create a user-friendly, sustainable and working solution."
       },
       {
         "title": "Test & launch",
-        "description": "I assure quality, configure the production environment and keep improving after release."
+        "description": "Ensure quality, performance and a stable solution in production."
       }
     ]
   }

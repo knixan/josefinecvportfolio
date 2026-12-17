@@ -14,7 +14,7 @@
     "bio2": "Jag arbetar främst med Next.js, TypeScript, React, Node.js, PostgreSQL och Prisma. Jag trivs särskilt i skärningspunkten mellan affärslogik och genomtänkt användargränssnitt.",
     "bio3": "Mina projekt utgår ofta från verkliga problem. Exempel är Knegarloggen, en SaaS-plattform med tre branschanpassade produkter, samt Kläder efter väder, en PWA med fokus på tillgänglighet och självständighet.",
     "bio4": "Det som driver mig är att identifiera verkliga problem, bygga genomtänkta lösningar och få ut dem i verkligheten.",
-    "primaryStack": "Primär Stack",
+    "primaryStack": "Primär stack",
     "stackDatabase": "Databas/ORM",
     "downloadCv": "Ladda ner CV",
     "downloadCvSv": "CV på svenska",
@@ -28,7 +28,7 @@
     "role": "Fullstackutvecklare · UX/UI · Produktutveckling",
     "skills": "Kompetens",
     "productionTitle": "Produktion & integrationer",
-    "productionText": "Jag arbetar även med hosting, domäner och DNS, miljövariabler, produktionsdatabaser, autentisering, betalningar och transaktionell e-post – utifrån projektets behov."
+    "productionText": "Jag arbetar även med hosting, domäner och DNS, miljövariabler, produktionsdatabaser, autentisering, betalningar och transaktionell e-post, utifrån projektets behov."
   },
   "approach": {
     "mindsetTitle": "Så tänker jag när jag jobbar",
@@ -195,7 +195,7 @@
         "alt": "Workeatout"
       },
       "nathanget": {
-        "title": "Näthänget – socialt nätverk för unga",
+        "title": "Näthänget: socialt nätverk för unga",
         "description": "Ett socialt nätverk för unga från 13 år, där trygghet för minderåriga går före funktioner. Andra användare ser bara ålder, aldrig e-post eller födelsedatum, och närvaro visas bara som en summa per plats. Det byggs i ett monorepo med webbapp i React och Vite, mobilapp i React Native/Expo och ett API i ASP.NET Core med Identity, Entity Framework Core och PostgreSQL. Regler och gränser skrivs på ett ställe i C# och genereras som typer och zod-scheman till webben och mobilen. Inloggning med e-postverifiering och lösenordsåterställning är på plats, och fler funktioner byggs vidare.",
         "alt": "Näthänget"
       },
@@ -205,12 +205,12 @@
         "alt": "Jonny Eriksson Konst"
       },
       "jobbsamlaren": {
-        "title": "Jobbsamlaren – AI-driven jobbsökning",
+        "title": "Jobbsamlaren: AI-driven jobbsökning",
         "description": "En webbapp som samlar jobbannonser från flera källor och använder AI för att matcha och rangordna dem mot användarens sökprofiler. AI:n analyserar CV:t, föreslår sökprofiler och skriver personliga brev anpassade till varje annons. Användaren kopplar sin egen Gemini API-nyckel, som lagras krypterad med AES-256-GCM.",
         "alt": "Jobbsamlaren"
       },
       "knegarloggen": {
-        "title": "Knegarloggen – tre SaaS-produkter i en plattform",
+        "title": "Knegarloggen: tre SaaS-produkter i en plattform",
         "description": "En modulär SaaS-plattform med tre branschanpassade produkter i ett pnpm-monorepo: Knegarloggen för hantverkare med ROT-avdrag, Hemfixloggen för hushållsnära tjänster med RUT-avdrag och Giggerloggen för frilansare och konsulter. Produkterna delar all kod och skiljer sig bara i varumärke, startsida och skatteavdrag. De hanterar kunder, jobb, arbetstid, material och resor och skapar fakturor som PDF, med 30 dagars provperiod och prenumeration via Stripe. Plattformen växte ur loggverktyget jag byggde för Skeninge VVS och utvecklas vidare.",
         "alt": "Knegarloggen"
       },
@@ -235,8 +235,8 @@
         "alt": "Kod och Design"
       },
       "skeningeVvs": {
-        "title": "Skeninge VVS AB – hemsida och jobblogg",
-        "description": "Hemsida och skräddarsytt verksamhetssystem för en lokal VVS-firma i Skänninge. Hemsidan har egna illustrationer, SEO och strukturerad data. Loggen är en mobilanpassad app där ägaren loggar jobb, arbetstid, material och resor direkt på plats, söker i Ahlsells prislistor och skapar offerter och fakturor som PDF – med ROT-avdrag, omvänd moms och kreditfakturor. Kundregister, lager och statistik ingår, och fakturaberäkningarna är enhetstestade och körs i CI.",
+        "title": "Skeninge VVS AB: hemsida och jobblogg",
+        "description": "Hemsida och skräddarsytt verksamhetssystem för en lokal VVS-firma i Skänninge. Hemsidan har egna illustrationer, SEO och strukturerad data. Loggen är en mobilanpassad app där ägaren loggar jobb, arbetstid, material och resor direkt på plats, söker i Ahlsells prislistor och skapar offerter och fakturor som PDF med ROT-avdrag, omvänd moms och kreditfakturor. Kundregister, lager och statistik ingår, och fakturaberäkningarna är enhetstestade och körs i CI.",
         "alt": "Skeninge VVS AB:s hemsida visad på dator, surfplatta och mobil"
       },
       "sweettimeUf": {
@@ -248,6 +248,8 @@
     "featuredTitle": "Utvalda projekt",
     "ongoing": "Pågående",
     "viewProject": "Visa projekt",
+    "readMore": "Läs mer",
+    "readLess": "Visa mindre",
     "seeAll": "Se alla projekt",
     "scrollToProjects": "Se mina projekt",
     "closeImage": "Stäng bild"
@@ -285,21 +287,20 @@
     "backToTop": "Till toppen"
   },
   "journey": {
-    "eyebrow": "Hela utvecklingskedjan",
-    "title": "Från problem till produkt i produktion",
-    "intro": "Jag tar ansvar för hela resan: förstår behovet, formger lösningen, bygger den och ser till att den fungerar efter lansering.",
+    "title": "Hela utvecklingskedjan",
+    "subtitle": "Från problem till produkt i produktion.",
     "phases": [
       {
         "title": "Förstå & planera",
-        "description": "Jag analyserar användarbehov och verksamhetskrav, väljer arkitektur och planerar arbetet."
+        "description": "Analysera behov, mål och förutsättningar."
       },
       {
         "title": "Designa & bygga",
-        "description": "Jag skapar användarvänliga gränssnitt och utvecklar frontend, backend och integrationer med AI som stöd i arbetsflödet."
+        "description": "Skapa en användarvänlig, hållbar och fungerande lösning."
       },
       {
         "title": "Testa & driftsätta",
-        "description": "Jag kvalitetssäkrar lösningen, konfigurerar produktionsmiljön och fortsätter förbättra efter publicering."
+        "description": "Säkra kvalitet, prestanda och en stabil lösning i produktion."
       }
     ]
   }

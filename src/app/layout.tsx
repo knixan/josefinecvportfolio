@@ -17,9 +17,9 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Josefine Eriksson – Fullstack Developer & Product Engineer",
+  title: "Josefine Eriksson | Fullstack Developer & Product Engineer",
   description:
-    "Portfolio för Josefine Eriksson – fullstackutvecklare med bakgrund inom UX/UI, produktutveckling och design.",
+    "Portfolio för Josefine Eriksson, fullstackutvecklare med bakgrund inom UX/UI, produktutveckling och design.",
 };
 
 export default function RootLayout({
