@@ -194,6 +194,11 @@
         "description": "Diet and training SaaS app built as a PWA. Members pick recipes for a 1–7 day menu and get a combined shopping list and daily calorie summary. AI food analysis helps users better understand what they eat. Admins manage recipes, ingredients and members, with authentication, email verification and image uploads.",
         "alt": "Workeatout"
       },
+      "snickarappen": {
+        "title": "Snickarappen: UX/UI for a SaaS for carpenters",
+        "description": "Snickarappen is a SaaS service for carpenters that produces quantity take-offs, labour time, quotes and material lists in seconds. I have worked on the design across the whole app, including colours, buttons, dropdowns, hover states and other CSS. My focus has been redesigning complete views: cost calculations, quotes, statistics, newsletters, settings, My pages, the member view and the side menu. I also designed the UX/UI flow for placing facades, windows and doors, as well as the view for deleting projects. On the backend I have made smaller, focused changes, for example to support adding and replacing images. The 3D engine and most of the backend are outside my part of the project.",
+        "alt": "The Snickarappen home page shown on desktop, tablet and mobile, together with the colour palette"
+      },
       "nathanget": {
         "title": "Näthänget: social network for young people",
         "description": "A social network for young people aged 13 and up, where safety for minors comes before features. Other users only see age, never email or date of birth, and presence is only shown as a total per place. It is built in a monorepo with a React and Vite web app, a React Native/Expo mobile app and an ASP.NET Core API with Identity, Entity Framework Core and PostgreSQL. Rules and limits are written once in C# and generated as types and zod schemas for the web and mobile apps. Sign-in with email verification and password reset is in place, and more features are being built.",

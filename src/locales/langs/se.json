@@ -194,6 +194,11 @@
         "description": "SaaS-app för kost och träning, byggd som PWA. Medlemmar väljer recept till sin meny för 1–7 dagar och får en sammanräknad inköpslista och kcal per dag. Med AI kan maten analyseras för att ge bättre koll på innehållet. Admin hanterar recept, ingredienser och medlemmar, med inloggning, e-postverifiering och bilduppladdning.",
         "alt": "Workeatout"
       },
+      "snickarappen": {
+        "title": "Snickarappen: UX/UI för en SaaS för snickare",
+        "description": "Snickarappen är en SaaS-tjänst för snickare som tar fram mängdning, arbetstid, offert och materiallista på några sekunder. Jag har arbetat med designen i hela appen, med färger, knappar, dropdowns, hover-lägen och övrig CSS. Mitt fokus har varit att designa om hela vyer: kalkyl, offert, statistik, nyhetsbrev, inställningar, Mina sidor, medlemsvyn och vänstermenyn. Jag har också tagit fram UX/UI-flödet för att placera fasad, fönster och dörrar, samt vyn för att ta bort projekt. I backend har jag gjort avgränsade ändringar, bland annat för att kunna lägga till och byta bilder. 3D-motorn och större delen av backend ligger utanför min del av projektet.",
+        "alt": "Snickarappens startsida visad på dator, surfplatta och mobil, tillsammans med färgpaletten"
+      },
       "nathanget": {
         "title": "Näthänget: socialt nätverk för unga",
         "description": "Ett socialt nätverk för unga från 13 år, där trygghet för minderåriga går före funktioner. Andra användare ser bara ålder, aldrig e-post eller födelsedatum, och närvaro visas bara som en summa per plats. Det byggs i ett monorepo med webbapp i React och Vite, mobilapp i React Native/Expo och ett API i ASP.NET Core med Identity, Entity Framework Core och PostgreSQL. Regler och gränser skrivs på ett ställe i C# och genereras som typer och zod-scheman till webben och mobilen. Inloggning med e-postverifiering och lösenordsåterställning är på plats, och fler funktioner byggs vidare.",

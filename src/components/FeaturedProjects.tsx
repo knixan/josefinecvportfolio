@@ -3,7 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FaArrowRight, FaChevronDown, FaGithub } from "react-icons/fa";
+import { FaArrowRight, FaChevronDown, FaFigma, FaGithub } from "react-icons/fa";
 import { FEATURED_KEYS, PROJECT_DATA } from "./portfolio";
 import { useTranslate } from "@/locales/use-locales";
 
@@ -89,7 +89,7 @@ function FeaturedCard({
           </button>
         )}
 
-        <div className="mt-3 flex items-center gap-5">
+        <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
           {href && (
             <Link
               href={href}
@@ -113,6 +113,17 @@ function FeaturedCard({
             >
               <FaGithub aria-hidden />
               {t("portfolio.linkGithub")}
+            </Link>
+          )}
+          {data.figmaLink && (
+            <Link
+              href={data.figmaLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="relative z-10 inline-flex items-center gap-2 text-sm text-slate-500 hover:text-ink transition-colors"
+            >
+              <FaFigma aria-hidden />
+              {t("portfolio.linkFigma")}
             </Link>
           )}
         </div>

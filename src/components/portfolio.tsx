@@ -9,15 +9,16 @@ type Category = "featured" | "apps" | "websites" | "design";
 
 export const FEATURED_KEYS: string[] = [
   "skeningeVvs",
+  "snickarappen",
   "jobbsamlaren",
-  "knegarloggen",
-  "kladerEfterVader",
   "workeatout",
+  "kladerEfterVader",
 ];
 
 const PROJECT_KEYS: string[] = [
   "jobbsamlaren",
   "workeatout",
+  "snickarappen",
   "nathanget",
   "jonnyerikssonKonst",
   "knegarloggen",
@@ -61,6 +62,13 @@ export const PROJECT_DATA: Record<
     codeLink: "https://github.com/knixan/workeatout",
     figmaLink:
       "https://www.figma.com/design/LvCzsWhQHvI5p4MbcXCSa8/workeatout?node-id=0-1",
+  },
+  snickarappen: {
+    image: "/image/mockupbilder/snickarappen.png",
+    tech: "Figma",
+    categories: ["apps"],
+    figmaLink:
+      "https://www.figma.com/design/8O8SuwBDK9u4OaM2lnDsxN/Snickarappen?node-id=0-1",
   },
   nathanget: {
     image: "/image/mockupbilder/näthänget.webp",
